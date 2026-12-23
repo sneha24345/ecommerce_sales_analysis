@@ -68,7 +68,7 @@ Python is used for:
 ## dashboard
 ## Dashboard Preview
 
-![ecommerce Sales Dashboard](Images/dashboard img.png)
+![ecommerce Sales Dashboard](dashboard img.png)
 
 ## Conclusion
 The project demonstrates the use of Python and Power BI in the complete data analytics workflow. Python was used for data cleaning, preprocessing, and exploratory data analysis, while Power BI was used to develop an interactive dashboard for business performance monitoring.
