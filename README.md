@@ -65,7 +65,6 @@ Python is used for:
 •	August and December show strong monthly sales performance.
 •	UPI is the leading payment mode by revenue
 
-## dashboard
 ## Dashboard Preview
 
 ![ecommerce Sales analysis](https://github.com/sneha24345/ecommerce_sales_analysis/blob/main/ecommerce_dashboard.png?raw=true)
