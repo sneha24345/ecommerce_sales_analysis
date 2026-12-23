@@ -66,7 +66,9 @@ Python is used for:
 •	UPI is the leading payment mode by revenue
 
 ## dashboard
-https://github.com/sneha24345/ecommerce_sales_analysis/blob/main/cleaned_ecommerce_sales.csv.csv
+## Dashboard Preview
+
+![ecommerce Sales Dashboard](Images/dashboard img.png)
 
 ## Conclusion
 The project demonstrates the use of Python and Power BI in the complete data analytics workflow. Python was used for data cleaning, preprocessing, and exploratory data analysis, while Power BI was used to develop an interactive dashboard for business performance monitoring.
