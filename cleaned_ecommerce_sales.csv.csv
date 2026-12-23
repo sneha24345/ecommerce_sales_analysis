@@ -1,0 +1,601 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,City,Region,Product,Category,Quantity,Unit_Price,Discount,Payment_Mode,Sales,Cost,Profit,Month
+ORD0001,2025-02-02,CUST0140,Kabir Mehta,Kolkata,East,Backpack,Fashion,2,42.0,0.2,Debit Card,67.2,46.0,21.2,February
+ORD0002,2025-03-15,CUST0017,Diya Patel,Pune,West,Desk Organizer,Books & Stationery,3,22.0,0.15,Cash on Delivery,56.1,30.0,26.1,March
+ORD0003,2025-07-07,CUST0024,Arjun Das,Jaipur,North,Backpack,Fashion,3,42.0,0.05,Net Banking,119.7,69.0,50.7,July
+ORD0004,2025-10-13,CUST0116,Rohan Gupta,Chennai,South,Cricket Bat,Sports,3,48.0,0.05,UPI,136.8,87.0,49.8,October
+ORD0005,2025-02-03,CUST0100,Kiara Joshi,Jaipur,North,Wireless Mouse,Electronics,4,18.0,0.15,Debit Card,61.2,40.0,21.2,February
+ORD0006,2025-03-02,CUST0137,Diya Patel,Ahmedabad,West,Running Shoes,Fashion,1,68.0,0.2,Cash on Delivery,54.4,39.0,15.4,March
+ORD0007,2025-09-05,CUST0141,Meera Iyer,Ahmedabad,West,USB-C Hub,Electronics,2,32.0,0.05,UPI,60.8,38.0,22.8,September
+ORD0008,2025-07-19,CUST0028,Dev Malhotra,Ahmedabad,West,Yoga Mat,Sports,4,25.0,0.15,Net Banking,85.0,48.0,37.0,July
+ORD0009,2025-05-30,CUST0059,Tara Menon,Kochi,South,Running Shoes,Fashion,1,68.0,0.05,UPI,64.6,39.0,25.6,May
+ORD0010,2025-06-18,CUST0024,Arjun Das,Kolkata,East,Coffee Maker,Home & Kitchen,2,75.0,0.0,Debit Card,150.0,92.0,58.0,June
+ORD0011,2025-12-10,CUST0079,Ananya Nair,Mumbai,West,Cricket Bat,Sports,3,48.0,0.15,UPI,122.4,87.0,35.4,December
+ORD0012,2025-10-08,CUST0150,Neil Kapoor,Chennai,South,Cricket Bat,Sports,4,48.0,0.05,UPI,182.4,116.0,66.4,October
+ORD0013,2025-03-29,CUST0123,Ishaan Rao,Unknown,East,USB-C Hub,Electronics,4,32.0,0.0,UPI,128.0,76.0,52.0,March
+ORD0014,2025-10-18,CUST0142,Vivaan Shah,Ahmedabad,West,Desk Lamp,Home & Kitchen,2,28.0,0.15,Cash on Delivery,47.6,30.0,17.6,October
+ORD0015,2025-07-22,CUST0083,Sara Khan,Pune,West,Water Bottle,Home & Kitchen,1,16.0,0.0,UPI,16.0,6.0,10.0,July
+ORD0016,2025-06-10,CUST0121,Aarav Sharma,Kolkata,East,Coffee Maker,Home & Kitchen,4,75.0,0.1,Debit Card,270.0,184.0,86.0,June
+ORD0017,2025-07-29,CUST0115,Kiara Joshi,Pune,West,Water Bottle,Home & Kitchen,1,16.0,0.1,UPI,14.4,6.0,8.4,July
+ORD0018,2025-08-09,CUST0006,Meera Iyer,Hyderabad,South,Backpack,Fashion,4,42.0,0.0,Credit Card,168.0,92.0,76.0,August
+ORD0019,2025-12-29,CUST0154,Ananya Nair,Bengaluru,South,Smart Watch,Electronics,4,95.0,0.0,UPI,380.0,248.0,132.0,December
+ORD0020,2025-12-01,CUST0053,Sara Khan,Chennai,South,Desk Lamp,Home & Kitchen,1,28.0,0.1,Cash on Delivery,25.2,15.0,10.2,December
+ORD0021,2025-12-30,CUST0120,Neil Kapoor,Chennai,South,Backpack,Fashion,2,42.0,0.15,UPI,71.4,46.0,25.4,December
+ORD0022,2025-05-03,CUST0005,Kabir Mehta,Mumbai,West,Bluetooth Headphones,Electronics,4,45.0,0.15,Credit Card,153.0,108.0,45.0,May
+ORD0023,2025-09-19,CUST0030,Neil Kapoor,Kochi,South,Coffee Maker,Home & Kitchen,4,75.0,0.0,Debit Card,300.0,184.0,116.0,September
+ORD0024,2025-06-30,CUST0081,Meera Iyer,Mumbai,West,Running Shoes,Fashion,1,68.0,0.0,Debit Card,68.0,39.0,29.0,June
+ORD0025,2025-08-10,CUST0066,Meera Iyer,Kochi,South,Bluetooth Headphones,Electronics,2,45.0,0.0,Net Banking,90.0,54.0,36.0,August
+ORD0026,2025-05-14,CUST0164,Tara Menon,Chennai,South,Yoga Mat,Sports,2,25.0,0.0,Net Banking,50.0,24.0,26.0,May
+ORD0027,2025-04-07,CUST0141,Meera Iyer,Delhi,North,Yoga Mat,Sports,4,25.0,0.05,UPI,95.0,48.0,47.0,April
+ORD0028,2025-01-29,CUST0018,Ishaan Rao,Chennai,South,Notebook Set,Books & Stationery,1,12.0,0.05,UPI,11.4,5.0,6.4,January
+ORD0029,2025-09-21,CUST0056,Rohan Gupta,Jaipur,North,Water Bottle,Home & Kitchen,3,16.0,0.0,Cash on Delivery,48.0,18.0,30.0,September
+ORD0030,2025-01-08,CUST0137,Diya Patel,Chennai,South,Yoga Mat,Sports,3,25.0,0.05,Debit Card,71.25,36.0,35.25,January
+ORD0031,2025-02-21,CUST0106,Aarav Sharma,Bengaluru,South,Desk Lamp,Home & Kitchen,3,28.0,0.0,Credit Card,84.0,45.0,39.0,February
+ORD0032,2025-10-15,CUST0008,Sara Khan,Mumbai,West,Coffee Maker,Home & Kitchen,1,75.0,0.0,UPI,75.0,46.0,29.0,October
+ORD0033,2025-09-05,CUST0019,Ananya Nair,Mumbai,West,Water Bottle,Home & Kitchen,4,16.0,0.0,Net Banking,64.0,24.0,40.0,September
+ORD0034,2025-12-28,CUST0105,Neil Kapoor,Chennai,South,Running Shoes,Fashion,3,68.0,0.1,Unknown,183.6,117.0,66.6,December
+ORD0035,2025-02-25,CUST0173,Sara Khan,Chennai,South,Coffee Maker,Home & Kitchen,2,75.0,0.15,UPI,127.5,92.0,35.5,February
+ORD0036,2025-04-11,CUST0088,Dev Malhotra,Kolkata,East,Coffee Maker,Home & Kitchen,2,75.0,0.2,Credit Card,120.0,92.0,28.0,April
+ORD0037,2025-07-17,CUST0086,Rohan Gupta,Jaipur,North,Cotton T-Shirt,Fashion,4,20.0,0.0,Credit Card,80.0,36.0,44.0,July
+ORD0038,2025-11-07,CUST0080,Kabir Mehta,Delhi,North,Wireless Mouse,Electronics,2,18.0,0.15,Cash on Delivery,30.6,20.0,10.6,November
+ORD0039,2025-07-18,CUST0026,Rohan Gupta,Hyderabad,South,Water Bottle,Home & Kitchen,2,16.0,0.0,Debit Card,32.0,12.0,20.0,July
+ORD0040,2025-02-13,CUST0051,Meera Iyer,Delhi,North,Desk Lamp,Home & Kitchen,3,28.0,0.15,Debit Card,71.4,45.0,26.4,February
+ORD0041,2025-04-28,CUST0020,Kabir Mehta,Kolkata,East,Notebook Set,Books & Stationery,4,12.0,0.0,UPI,48.0,20.0,28.0,April
+ORD0042,2025-02-21,CUST0100,Kiara Joshi,Pune,West,Running Shoes,Fashion,2,68.0,0.15,Cash on Delivery,115.6,78.0,37.6,February
+ORD0043,2025-12-18,CUST0058,Dev Malhotra,Delhi,North,Desk Organizer,Books & Stationery,3,22.0,0.0,Credit Card,66.0,30.0,36.0,December
+ORD0044,2025-11-27,CUST0047,Diya Patel,Kochi,South,Desk Organizer,Books & Stationery,1,22.0,0.0,UPI,22.0,10.0,12.0,November
+ORD0045,2025-04-20,CUST0079,Ananya Nair,Kochi,South,Desk Organizer,Books & Stationery,1,22.0,0.2,Debit Card,17.6,10.0,7.6,April
+ORD0046,2025-11-05,CUST0161,Rohan Gupta,Delhi,North,Notebook Set,Books & Stationery,1,12.0,0.1,UPI,10.8,5.0,5.8,November
+ORD0047,2025-01-09,CUST0139,Ananya Nair,Hyderabad,South,Desk Lamp,Home & Kitchen,2,28.0,0.05,UPI,53.2,30.0,23.2,January
+ORD0048,2025-09-26,CUST0135,Neil Kapoor,Hyderabad,South,Smart Watch,Electronics,1,95.0,0.2,UPI,76.0,62.0,14.0,September
+ORD0049,2025-01-12,CUST0023,Sara Khan,Bengaluru,South,Cricket Bat,Sports,4,48.0,0.0,UPI,192.0,116.0,76.0,January
+ORD0050,2025-05-15,CUST0108,Ishaan Rao,Ahmedabad,West,Notebook Set,Books & Stationery,1,12.0,0.0,UPI,12.0,5.0,7.0,May
+ORD0051,2025-12-31,CUST0140,Kabir Mehta,Hyderabad,South,Desk Organizer,Books & Stationery,2,22.0,0.1,UPI,39.6,20.0,19.6,December
+ORD0052,2025-12-08,CUST0003,Ishaan Rao,Mumbai,West,Smart Watch,Electronics,2,95.0,0.0,Debit Card,190.0,124.0,66.0,December
+ORD0053,2025-12-20,CUST0022,Vivaan Shah,Delhi,North,Coffee Maker,Home & Kitchen,4,75.0,0.15,Credit Card,255.0,184.0,71.0,December
+ORD0054,2025-06-02,CUST0036,Meera Iyer,Jaipur,North,Cricket Bat,Sports,1,48.0,0.15,Debit Card,40.8,29.0,11.8,June
+ORD0055,2025-10-29,CUST0024,Arjun Das,Chennai,South,Bluetooth Headphones,Electronics,3,45.0,0.2,Credit Card,108.0,81.0,27.0,October
+ORD0056,2025-12-22,CUST0055,Kiara Joshi,Mumbai,West,Coffee Maker,Home & Kitchen,3,75.0,0.1,Net Banking,202.5,138.0,64.5,December
+ORD0057,2025-07-10,CUST0052,Vivaan Shah,Kochi,South,Notebook Set,Books & Stationery,2,12.0,0.0,Credit Card,24.0,10.0,14.0,July
+ORD0058,2025-02-24,CUST0115,Kiara Joshi,Jaipur,North,Bluetooth Headphones,Electronics,3,45.0,0.0,Credit Card,135.0,81.0,54.0,February
+ORD0059,2025-01-03,CUST0174,Arjun Das,Mumbai,West,Water Bottle,Home & Kitchen,1,16.0,0.2,Cash on Delivery,12.8,6.0,6.8,January
+ORD0060,2025-06-07,CUST0085,Kiara Joshi,Kolkata,East,Dumbbell Set,Sports,4,55.0,0.0,UPI,220.0,136.0,84.0,June
+ORD0061,2025-04-16,CUST0150,Neil Kapoor,Delhi,North,Dumbbell Set,Sports,2,55.0,0.0,Credit Card,110.0,68.0,42.0,April
+ORD0062,2025-10-07,CUST0110,Kabir Mehta,Kochi,South,Notebook Set,Books & Stationery,4,12.0,0.1,Credit Card,43.2,20.0,23.2,October
+ORD0063,2025-02-13,CUST0068,Sara Khan,Kochi,South,Backpack,Fashion,1,42.0,0.1,Cash on Delivery,37.8,23.0,14.8,February
+ORD0064,2025-04-11,CUST0082,Vivaan Shah,Pune,West,Smart Watch,Electronics,2,95.0,0.0,Debit Card,190.0,124.0,66.0,April
+ORD0065,2025-11-03,CUST0147,Aisha Reddy,Kochi,South,Bluetooth Headphones,Electronics,4,45.0,0.0,Credit Card,180.0,108.0,72.0,November
+ORD0066,2025-05-11,CUST0027,Aisha Reddy,Mumbai,West,Cricket Bat,Sports,2,48.0,0.0,UPI,96.0,58.0,38.0,May
+ORD0067,2025-12-01,CUST0166,Aarav Sharma,Pune,West,USB-C Hub,Electronics,1,32.0,0.0,UPI,32.0,19.0,13.0,December
+ORD0068,2025-06-16,CUST0021,Meera Iyer,Pune,West,Wireless Mouse,Electronics,3,18.0,0.0,UPI,54.0,30.0,24.0,June
+ORD0069,2025-10-31,CUST0010,Kiara Joshi,Chennai,South,Water Bottle,Home & Kitchen,3,16.0,0.15,Credit Card,40.8,18.0,22.8,October
+ORD0070,2025-10-30,CUST0058,Dev Malhotra,Kochi,South,Coffee Maker,Home & Kitchen,3,75.0,0.2,Cash on Delivery,180.0,138.0,42.0,October
+ORD0071,2025-07-15,CUST0008,Sara Khan,Chennai,South,USB-C Hub,Electronics,4,32.0,0.0,UPI,128.0,76.0,52.0,July
+ORD0072,2025-08-23,CUST0103,Dev Malhotra,Kochi,South,Backpack,Fashion,2,42.0,0.0,Credit Card,84.0,46.0,38.0,August
+ORD0073,2025-12-04,CUST0095,Kabir Mehta,Jaipur,North,Bluetooth Headphones,Electronics,1,45.0,0.2,UPI,36.0,27.0,9.0,December
+ORD0074,2025-05-28,CUST0167,Diya Patel,Kolkata,East,Bluetooth Headphones,Electronics,4,45.0,0.2,Cash on Delivery,144.0,108.0,36.0,May
+ORD0075,2025-03-29,CUST0177,Aisha Reddy,Hyderabad,South,Cricket Bat,Sports,3,48.0,0.15,Debit Card,122.4,87.0,35.4,March
+ORD0076,2025-08-13,CUST0141,Meera Iyer,Ahmedabad,West,USB-C Hub,Electronics,4,32.0,0.1,Credit Card,115.2,76.0,39.2,August
+ORD0077,2025-12-19,CUST0155,Kabir Mehta,Jaipur,North,Backpack,Fashion,4,42.0,0.05,Debit Card,159.6,92.0,67.6,December
+ORD0078,2025-04-02,CUST0048,Ishaan Rao,Bengaluru,South,USB-C Hub,Electronics,2,32.0,0.05,Credit Card,60.8,38.0,22.8,April
+ORD0079,2025-08-09,CUST0042,Aisha Reddy,Hyderabad,South,Running Shoes,Fashion,3,68.0,0.05,UPI,193.8,117.0,76.8,August
+ORD0080,2025-06-08,CUST0069,Arjun Das,Mumbai,West,Yoga Mat,Sports,1,25.0,0.0,Net Banking,25.0,12.0,13.0,June
+ORD0081,2025-09-02,CUST0165,Neil Kapoor,Jaipur,North,Coffee Maker,Home & Kitchen,4,75.0,0.0,Credit Card,300.0,184.0,116.0,September
+ORD0082,2025-12-17,CUST0153,Ishaan Rao,Chennai,South,Desk Lamp,Home & Kitchen,1,28.0,0.15,Credit Card,23.8,15.0,8.8,December
+ORD0083,2025-10-07,CUST0114,Arjun Das,Bengaluru,South,Cotton T-Shirt,Fashion,1,20.0,0.15,UPI,17.0,9.0,8.0,October
+ORD0084,2025-08-07,CUST0126,Meera Iyer,Pune,West,Cricket Bat,Sports,4,48.0,0.0,Debit Card,192.0,116.0,76.0,August
+ORD0085,2025-08-21,CUST0018,Ishaan Rao,Kolkata,East,Yoga Mat,Sports,3,25.0,0.0,Net Banking,75.0,36.0,39.0,August
+ORD0086,2025-09-22,CUST0025,Kiara Joshi,Kochi,South,Desk Organizer,Books & Stationery,1,22.0,0.15,Credit Card,18.7,10.0,8.7,September
+ORD0087,2025-06-12,CUST0141,Meera Iyer,Kochi,South,Dumbbell Set,Sports,4,55.0,0.2,UPI,176.0,136.0,40.0,June
+ORD0088,2025-09-21,CUST0107,Diya Patel,Unknown,South,Bluetooth Headphones,Electronics,3,45.0,0.1,UPI,121.5,81.0,40.5,September
+ORD0089,2025-02-17,CUST0102,Aisha Reddy,Bengaluru,South,Water Bottle,Home & Kitchen,2,16.0,0.05,Credit Card,30.4,12.0,18.4,February
+ORD0090,2025-09-23,CUST0138,Ishaan Rao,Kochi,South,Dumbbell Set,Sports,3,55.0,0.05,Credit Card,156.75,102.0,54.75,September
+ORD0091,2025-02-20,CUST0168,Ishaan Rao,Jaipur,North,Bluetooth Headphones,Electronics,4,45.0,0.0,UPI,180.0,108.0,72.0,February
+ORD0092,2025-06-28,CUST0119,Tara Menon,Ahmedabad,West,Backpack,Fashion,4,42.0,0.15,Debit Card,142.8,92.0,50.8,June
+ORD0093,2025-09-24,CUST0061,Aarav Sharma,Ahmedabad,West,Notebook Set,Books & Stationery,4,12.0,0.15,UPI,40.8,20.0,20.8,September
+ORD0094,2025-10-18,CUST0066,Meera Iyer,Pune,West,Cotton T-Shirt,Fashion,2,20.0,0.0,UPI,40.0,18.0,22.0,October
+ORD0095,2025-02-01,CUST0169,Ananya Nair,Pune,West,Backpack,Fashion,3,42.0,0.05,Debit Card,119.7,69.0,50.7,February
+ORD0096,2025-03-06,CUST0100,Kiara Joshi,Kochi,South,Desk Organizer,Books & Stationery,2,22.0,0.15,Credit Card,37.4,20.0,17.4,March
+ORD0097,2025-02-21,CUST0068,Sara Khan,Kolkata,East,Desk Organizer,Books & Stationery,1,22.0,0.15,Net Banking,18.7,10.0,8.7,February
+ORD0098,2025-06-04,CUST0022,Vivaan Shah,Delhi,North,Cricket Bat,Sports,4,48.0,0.1,UPI,172.8,116.0,56.8,June
+ORD0099,2025-06-24,CUST0106,Aarav Sharma,Bengaluru,South,Yoga Mat,Sports,3,25.0,0.0,Credit Card,75.0,36.0,39.0,June
+ORD0100,2025-09-21,CUST0149,Tara Menon,Chennai,South,Cotton T-Shirt,Fashion,4,20.0,0.05,Credit Card,76.0,36.0,40.0,September
+ORD0101,2025-01-05,CUST0055,Kiara Joshi,Pune,West,Notebook Set,Books & Stationery,3,12.0,0.15,UPI,30.6,15.0,15.6,January
+ORD0102,2025-05-23,CUST0180,Neil Kapoor,Bengaluru,South,Notebook Set,Books & Stationery,3,12.0,0.0,Cash on Delivery,36.0,15.0,21.0,May
+ORD0103,2025-01-16,CUST0020,Kabir Mehta,Kolkata,East,Desk Organizer,Books & Stationery,1,22.0,0.1,Debit Card,19.8,10.0,9.8,January
+ORD0104,2025-08-16,CUST0017,Diya Patel,Kolkata,East,Notebook Set,Books & Stationery,4,12.0,0.0,UPI,48.0,20.0,28.0,August
+ORD0105,2025-06-15,CUST0026,Rohan Gupta,Jaipur,North,Dumbbell Set,Sports,4,55.0,0.0,Cash on Delivery,220.0,136.0,84.0,June
+ORD0106,2025-04-16,CUST0119,Tara Menon,Kochi,South,Wireless Mouse,Electronics,1,18.0,0.0,UPI,18.0,10.0,8.0,April
+ORD0107,2025-10-27,CUST0110,Kabir Mehta,Kochi,South,Cricket Bat,Sports,4,48.0,0.0,Cash on Delivery,192.0,116.0,76.0,October
+ORD0108,2025-03-31,CUST0011,Rohan Gupta,Kolkata,East,Cricket Bat,Sports,4,48.0,0.2,Debit Card,153.6,116.0,37.6,March
+ORD0109,2025-11-05,CUST0126,Meera Iyer,Jaipur,North,Cricket Bat,Sports,2,48.0,0.0,UPI,96.0,58.0,38.0,November
+ORD0110,2025-02-11,CUST0023,Sara Khan,Kolkata,East,Coffee Maker,Home & Kitchen,3,75.0,0.15,Debit Card,191.25,138.0,53.25,February
+ORD0111,2025-02-01,CUST0154,Ananya Nair,Chennai,South,USB-C Hub,Electronics,4,32.0,0.15,UPI,108.8,76.0,32.8,February
+ORD0112,2025-01-06,CUST0049,Ananya Nair,Bengaluru,South,Yoga Mat,Sports,3,25.0,0.2,Debit Card,60.0,36.0,24.0,January
+ORD0113,2025-07-05,CUST0010,Kiara Joshi,Bengaluru,South,Desk Lamp,Home & Kitchen,1,28.0,0.0,Cash on Delivery,28.0,15.0,13.0,July
+ORD0114,2025-06-17,CUST0128,Sara Khan,Chennai,South,USB-C Hub,Electronics,2,32.0,0.0,UPI,64.0,38.0,26.0,June
+ORD0115,2025-05-18,CUST0177,Aisha Reddy,Pune,West,Backpack,Fashion,3,42.0,0.15,Debit Card,107.1,69.0,38.1,May
+ORD0116,2025-11-15,CUST0104,Tara Menon,Chennai,South,USB-C Hub,Electronics,1,32.0,0.2,UPI,25.6,19.0,6.6,November
+ORD0117,2025-06-02,CUST0105,Neil Kapoor,Pune,West,Yoga Mat,Sports,2,25.0,0.1,Net Banking,45.0,24.0,21.0,June
+ORD0118,2025-02-27,CUST0027,Aisha Reddy,Chennai,South,Coffee Maker,Home & Kitchen,3,75.0,0.05,Credit Card,213.75,138.0,75.75,February
+ORD0119,2025-02-17,CUST0022,Vivaan Shah,Kochi,South,USB-C Hub,Electronics,4,32.0,0.0,UPI,128.0,76.0,52.0,February
+ORD0120,2025-08-13,CUST0078,Ishaan Rao,Ahmedabad,West,Desk Lamp,Home & Kitchen,2,28.0,0.1,Credit Card,50.4,30.0,20.4,August
+ORD0121,2025-02-26,CUST0074,Tara Menon,Jaipur,North,Smart Watch,Electronics,4,95.0,0.1,UPI,342.0,248.0,94.0,February
+ORD0122,2025-12-02,CUST0007,Vivaan Shah,Delhi,North,Backpack,Fashion,2,42.0,0.05,UPI,79.8,46.0,33.8,December
+ORD0123,2025-02-04,CUST0104,Tara Menon,Hyderabad,South,Water Bottle,Home & Kitchen,3,16.0,0.15,Debit Card,40.8,18.0,22.8,February
+ORD0124,2025-08-03,CUST0118,Dev Malhotra,Kolkata,East,Cotton T-Shirt,Fashion,1,20.0,0.15,Credit Card,17.0,9.0,8.0,August
+ORD0125,2025-03-13,CUST0078,Ishaan Rao,Pune,West,Desk Lamp,Home & Kitchen,3,28.0,0.05,Credit Card,79.8,45.0,34.8,March
+ORD0126,2025-10-23,CUST0133,Dev Malhotra,Pune,West,Notebook Set,Books & Stationery,1,12.0,0.2,Credit Card,9.6,5.0,4.6,October
+ORD0127,2025-09-25,CUST0094,Ananya Nair,Delhi,North,Dumbbell Set,Sports,1,55.0,0.0,Cash on Delivery,55.0,34.0,21.0,September
+ORD0128,2025-05-21,CUST0089,Tara Menon,Bengaluru,South,Bluetooth Headphones,Electronics,1,45.0,0.0,Cash on Delivery,45.0,27.0,18.0,May
+ORD0129,2025-10-27,CUST0011,Rohan Gupta,Bengaluru,South,Cotton T-Shirt,Fashion,3,20.0,0.05,UPI,57.0,27.0,30.0,October
+ORD0130,2025-09-24,CUST0057,Aisha Reddy,Bengaluru,South,Dumbbell Set,Sports,4,55.0,0.0,Cash on Delivery,220.0,136.0,84.0,September
+ORD0131,2025-09-15,CUST0155,Kabir Mehta,Chennai,South,Running Shoes,Fashion,3,68.0,0.0,Debit Card,204.0,117.0,87.0,September
+ORD0132,2025-09-01,CUST0022,Vivaan Shah,Pune,West,Running Shoes,Fashion,3,68.0,0.2,Net Banking,163.2,117.0,46.2,September
+ORD0133,2025-06-14,CUST0139,Ananya Nair,Chennai,South,Cotton T-Shirt,Fashion,4,20.0,0.15,Debit Card,68.0,36.0,32.0,June
+ORD0134,2025-10-02,CUST0070,Kiara Joshi,Kochi,South,Desk Lamp,Home & Kitchen,2,28.0,0.0,UPI,56.0,30.0,26.0,October
+ORD0135,2025-10-04,CUST0095,Kabir Mehta,Chennai,South,USB-C Hub,Electronics,3,32.0,0.0,Cash on Delivery,96.0,57.0,39.0,October
+ORD0136,2025-12-02,CUST0179,Tara Menon,Kochi,South,Water Bottle,Home & Kitchen,1,16.0,0.2,Net Banking,12.8,6.0,6.8,December
+ORD0137,2025-08-26,CUST0026,Rohan Gupta,Pune,West,Backpack,Fashion,4,42.0,0.05,UPI,159.6,92.0,67.6,August
+ORD0138,2025-11-01,CUST0136,Aarav Sharma,Bengaluru,South,Backpack,Fashion,2,42.0,0.05,UPI,79.8,46.0,33.8,November
+ORD0139,2025-04-22,CUST0033,Ishaan Rao,Delhi,North,Notebook Set,Books & Stationery,4,12.0,0.0,UPI,48.0,20.0,28.0,April
+ORD0140,2025-03-12,CUST0053,Sara Khan,Mumbai,West,Coffee Maker,Home & Kitchen,4,75.0,0.1,Credit Card,270.0,184.0,86.0,March
+ORD0141,2025-01-06,CUST0016,Aarav Sharma,Delhi,North,Smart Watch,Electronics,4,95.0,0.2,Debit Card,304.0,248.0,56.0,January
+ORD0142,2025-07-23,CUST0117,Aisha Reddy,Chennai,South,Yoga Mat,Sports,4,25.0,0.15,UPI,85.0,48.0,37.0,July
+ORD0143,2025-09-22,CUST0066,Meera Iyer,Ahmedabad,West,Water Bottle,Home & Kitchen,4,16.0,0.05,Cash on Delivery,60.8,24.0,36.8,September
+ORD0144,2025-05-01,CUST0087,Aisha Reddy,Pune,West,Dumbbell Set,Sports,3,55.0,0.2,Credit Card,132.0,102.0,30.0,May
+ORD0145,2025-06-07,CUST0164,Tara Menon,Hyderabad,South,Water Bottle,Home & Kitchen,1,16.0,0.2,UPI,12.8,6.0,6.8,June
+ORD0146,2025-08-01,CUST0090,Neil Kapoor,Jaipur,North,Coffee Maker,Home & Kitchen,3,75.0,0.0,Credit Card,225.0,138.0,87.0,August
+ORD0147,2025-12-31,CUST0166,Aarav Sharma,Kolkata,East,Desk Lamp,Home & Kitchen,2,28.0,0.0,UPI,56.0,30.0,26.0,December
+ORD0148,2025-04-26,CUST0035,Kabir Mehta,Delhi,North,Wireless Mouse,Electronics,3,18.0,0.2,Credit Card,43.2,30.0,13.2,April
+ORD0149,2025-06-03,CUST0056,Rohan Gupta,Mumbai,West,Water Bottle,Home & Kitchen,3,16.0,0.0,UPI,48.0,18.0,30.0,June
+ORD0150,2025-03-04,CUST0127,Vivaan Shah,Pune,West,Desk Lamp,Home & Kitchen,3,28.0,0.2,Debit Card,67.2,45.0,22.2,March
+ORD0151,2025-11-17,CUST0086,Rohan Gupta,Kochi,South,Dumbbell Set,Sports,3,55.0,0.2,Debit Card,132.0,102.0,30.0,November
+ORD0152,2025-04-14,CUST0174,Arjun Das,Kolkata,East,Dumbbell Set,Sports,2,55.0,0.2,UPI,88.0,68.0,20.0,April
+ORD0153,2025-07-05,CUST0132,Aisha Reddy,Jaipur,North,Backpack,Fashion,3,42.0,0.1,Debit Card,113.4,69.0,44.4,July
+ORD0154,2025-06-02,CUST0175,Kiara Joshi,Mumbai,West,Desk Organizer,Books & Stationery,1,22.0,0.0,Debit Card,22.0,10.0,12.0,June
+ORD0155,2025-12-21,CUST0135,Neil Kapoor,Kolkata,East,Running Shoes,Fashion,1,68.0,0.0,UPI,68.0,39.0,29.0,December
+ORD0156,2025-07-05,CUST0140,Kabir Mehta,Kochi,South,Coffee Maker,Home & Kitchen,4,75.0,0.2,Credit Card,240.0,184.0,56.0,July
+ORD0157,2025-04-29,CUST0177,Aisha Reddy,Delhi,North,Backpack,Fashion,1,42.0,0.15,UPI,35.7,23.0,12.7,April
+ORD0158,2025-03-23,CUST0100,Kiara Joshi,Pune,West,Cricket Bat,Sports,2,48.0,0.2,Cash on Delivery,76.8,58.0,18.8,March
+ORD0159,2025-03-29,CUST0007,Vivaan Shah,Bengaluru,South,Running Shoes,Fashion,4,68.0,0.0,UPI,272.0,156.0,116.0,March
+ORD0160,2025-12-07,CUST0122,Diya Patel,Ahmedabad,West,Yoga Mat,Sports,3,25.0,0.15,Cash on Delivery,63.75,36.0,27.75,December
+ORD0161,2025-09-28,CUST0134,Tara Menon,Hyderabad,South,Cricket Bat,Sports,2,48.0,0.0,UPI,96.0,58.0,38.0,September
+ORD0162,2025-02-07,CUST0112,Vivaan Shah,Delhi,North,Cricket Bat,Sports,2,48.0,0.0,Credit Card,96.0,58.0,38.0,February
+ORD0163,2025-04-06,CUST0122,Diya Patel,Pune,West,Wireless Mouse,Electronics,4,18.0,0.05,Cash on Delivery,68.4,40.0,28.4,April
+ORD0164,2025-08-11,CUST0121,Aarav Sharma,Delhi,North,Smart Watch,Electronics,2,95.0,0.2,UPI,152.0,124.0,28.0,August
+ORD0165,2025-10-12,CUST0154,Ananya Nair,Kochi,South,Cotton T-Shirt,Fashion,3,20.0,0.1,Credit Card,54.0,27.0,27.0,October
+ORD0166,2025-02-11,CUST0050,Kabir Mehta,Pune,West,Notebook Set,Books & Stationery,4,12.0,0.0,UPI,48.0,20.0,28.0,February
+ORD0167,2025-09-04,CUST0062,Diya Patel,Chennai,South,Yoga Mat,Sports,2,25.0,0.15,Net Banking,42.5,24.0,18.5,September
+ORD0168,2025-08-21,CUST0054,Arjun Das,Ahmedabad,West,Backpack,Fashion,3,42.0,0.0,Credit Card,126.0,69.0,57.0,August
+ORD0169,2025-03-10,CUST0180,Neil Kapoor,Jaipur,North,Yoga Mat,Sports,3,25.0,0.1,Credit Card,67.5,36.0,31.5,March
+ORD0170,2025-06-30,CUST0165,Neil Kapoor,Delhi,North,Coffee Maker,Home & Kitchen,2,75.0,0.0,Credit Card,150.0,92.0,58.0,June
+ORD0171,2025-01-31,CUST0013,Dev Malhotra,Hyderabad,South,Smart Watch,Electronics,3,95.0,0.0,Credit Card,285.0,186.0,99.0,January
+ORD0172,2025-12-18,CUST0115,Kiara Joshi,Jaipur,North,Running Shoes,Fashion,2,68.0,0.05,Net Banking,129.2,78.0,51.2,December
+ORD0173,2025-12-18,CUST0136,Aarav Sharma,Pune,West,Water Bottle,Home & Kitchen,4,16.0,0.0,Cash on Delivery,64.0,24.0,40.0,December
+ORD0174,2025-05-22,CUST0043,Dev Malhotra,Pune,West,Cotton T-Shirt,Fashion,4,20.0,0.2,Credit Card,64.0,36.0,28.0,May
+ORD0175,2025-12-26,CUST0134,Tara Menon,Delhi,North,Water Bottle,Home & Kitchen,3,16.0,0.1,UPI,43.2,18.0,25.2,December
+ORD0176,2025-11-08,CUST0044,Tara Menon,Delhi,North,Cotton T-Shirt,Fashion,1,20.0,0.0,Cash on Delivery,20.0,9.0,11.0,November
+ORD0177,2025-01-01,CUST0051,Meera Iyer,Bengaluru,South,Water Bottle,Home & Kitchen,2,16.0,0.15,Cash on Delivery,27.2,12.0,15.2,January
+ORD0178,2025-08-20,CUST0079,Ananya Nair,Jaipur,North,Coffee Maker,Home & Kitchen,4,75.0,0.2,Debit Card,240.0,184.0,56.0,August
+ORD0179,2025-04-04,CUST0147,Aisha Reddy,Kolkata,East,Notebook Set,Books & Stationery,2,12.0,0.15,UPI,20.4,10.0,10.4,April
+ORD0180,2025-03-04,CUST0102,Aisha Reddy,Hyderabad,South,Bluetooth Headphones,Electronics,2,45.0,0.1,Net Banking,81.0,54.0,27.0,March
+ORD0181,2025-10-12,CUST0093,Ishaan Rao,Kochi,South,Backpack,Fashion,1,42.0,0.0,Net Banking,42.0,23.0,19.0,October
+ORD0182,2025-09-27,CUST0019,Ananya Nair,Delhi,North,Wireless Mouse,Electronics,1,18.0,0.0,UPI,18.0,10.0,8.0,September
+ORD0183,2025-12-26,CUST0082,Vivaan Shah,Delhi,North,Coffee Maker,Home & Kitchen,4,75.0,0.0,UPI,300.0,184.0,116.0,December
+ORD0184,2025-11-07,CUST0021,Meera Iyer,Kolkata,East,Running Shoes,Fashion,4,68.0,0.0,Debit Card,272.0,156.0,116.0,November
+ORD0185,2025-06-13,CUST0038,Sara Khan,Kochi,South,Cotton T-Shirt,Fashion,2,20.0,0.05,Credit Card,38.0,18.0,20.0,June
+ORD0186,2025-02-25,CUST0001,Aarav Sharma,Delhi,North,Bluetooth Headphones,Electronics,2,45.0,0.2,UPI,72.0,54.0,18.0,February
+ORD0187,2025-02-10,CUST0092,Diya Patel,Delhi,North,Coffee Maker,Home & Kitchen,1,75.0,0.0,Credit Card,75.0,46.0,29.0,February
+ORD0188,2025-07-21,CUST0141,Meera Iyer,Chennai,South,Cricket Bat,Sports,3,48.0,0.0,UPI,144.0,87.0,57.0,July
+ORD0189,2025-08-07,CUST0044,Tara Menon,Kochi,South,Coffee Maker,Home & Kitchen,4,75.0,0.15,UPI,255.0,184.0,71.0,August
+ORD0190,2025-09-29,CUST0060,Neil Kapoor,Delhi,North,Notebook Set,Books & Stationery,2,12.0,0.0,Credit Card,24.0,10.0,14.0,September
+ORD0191,2025-11-12,CUST0129,Arjun Das,Mumbai,West,USB-C Hub,Electronics,3,32.0,0.0,UPI,96.0,57.0,39.0,November
+ORD0192,2025-01-08,CUST0166,Aarav Sharma,Bengaluru,South,Wireless Mouse,Electronics,4,18.0,0.0,UPI,72.0,40.0,32.0,January
+ORD0193,2025-02-26,CUST0020,Kabir Mehta,Ahmedabad,West,Desk Lamp,Home & Kitchen,2,28.0,0.0,Credit Card,56.0,30.0,26.0,February
+ORD0194,2025-03-26,CUST0107,Diya Patel,Kolkata,East,Cricket Bat,Sports,2,48.0,0.0,Cash on Delivery,96.0,58.0,38.0,March
+ORD0195,2025-07-14,CUST0112,Vivaan Shah,Chennai,South,USB-C Hub,Electronics,4,32.0,0.15,Cash on Delivery,108.8,76.0,32.8,July
+ORD0196,2025-04-17,CUST0046,Aarav Sharma,Delhi,North,Notebook Set,Books & Stationery,3,12.0,0.05,Debit Card,34.2,15.0,19.2,April
+ORD0197,2025-11-28,CUST0178,Dev Malhotra,Bengaluru,South,Running Shoes,Fashion,3,68.0,0.15,UPI,173.4,117.0,56.4,November
+ORD0198,2025-07-20,CUST0144,Arjun Das,Mumbai,West,Desk Lamp,Home & Kitchen,2,28.0,0.0,Credit Card,56.0,30.0,26.0,July
+ORD0199,2025-08-21,CUST0058,Dev Malhotra,Jaipur,North,Bluetooth Headphones,Electronics,4,45.0,0.0,UPI,180.0,108.0,72.0,August
+ORD0200,2025-05-20,CUST0004,Ananya Nair,Ahmedabad,West,USB-C Hub,Electronics,3,32.0,0.15,Debit Card,81.6,57.0,24.6,May
+ORD0201,2025-04-21,CUST0133,Dev Malhotra,Jaipur,North,Cotton T-Shirt,Fashion,1,20.0,0.2,Credit Card,16.0,9.0,7.0,April
+ORD0202,2025-03-28,CUST0023,Sara Khan,Ahmedabad,West,USB-C Hub,Electronics,3,32.0,0.15,UPI,81.6,57.0,24.6,March
+ORD0203,2025-10-17,CUST0092,Diya Patel,Mumbai,West,Desk Organizer,Books & Stationery,2,22.0,0.0,UPI,44.0,20.0,24.0,October
+ORD0204,2025-07-21,CUST0179,Tara Menon,Pune,West,Water Bottle,Home & Kitchen,2,16.0,0.0,Cash on Delivery,32.0,12.0,20.0,July
+ORD0205,2025-02-03,CUST0159,Arjun Das,Unknown,South,Water Bottle,Home & Kitchen,1,16.0,0.1,UPI,14.4,6.0,8.4,February
+ORD0206,2025-09-21,CUST0010,Kiara Joshi,Chennai,South,Water Bottle,Home & Kitchen,1,16.0,0.0,Debit Card,16.0,6.0,10.0,September
+ORD0207,2025-12-23,CUST0151,Aarav Sharma,Mumbai,West,Wireless Mouse,Electronics,1,18.0,0.1,UPI,16.2,10.0,6.2,December
+ORD0208,2025-11-06,CUST0158,Sara Khan,Jaipur,North,Smart Watch,Electronics,3,95.0,0.1,Credit Card,256.5,186.0,70.5,November
+ORD0209,2025-07-11,CUST0072,Aisha Reddy,Ahmedabad,West,Yoga Mat,Sports,3,25.0,0.15,Credit Card,63.75,36.0,27.75,July
+ORD0210,2025-04-08,CUST0137,Diya Patel,Ahmedabad,West,Desk Organizer,Books & Stationery,1,22.0,0.05,Credit Card,20.9,10.0,10.9,April
+ORD0211,2025-12-11,CUST0003,Ishaan Rao,Bengaluru,South,Dumbbell Set,Sports,2,55.0,0.1,Credit Card,99.0,68.0,31.0,December
+ORD0212,2025-12-09,CUST0017,Diya Patel,Ahmedabad,West,Notebook Set,Books & Stationery,3,12.0,0.05,Debit Card,34.2,15.0,19.2,December
+ORD0213,2025-06-21,CUST0027,Aisha Reddy,Hyderabad,South,Desk Organizer,Books & Stationery,2,22.0,0.0,UPI,44.0,20.0,24.0,June
+ORD0214,2025-12-02,CUST0155,Kabir Mehta,Kochi,South,Notebook Set,Books & Stationery,1,12.0,0.0,Credit Card,12.0,5.0,7.0,December
+ORD0215,2025-11-18,CUST0133,Dev Malhotra,Kolkata,East,Notebook Set,Books & Stationery,3,12.0,0.05,Credit Card,34.2,15.0,19.2,November
+ORD0216,2025-02-02,CUST0134,Tara Menon,Kolkata,East,Yoga Mat,Sports,3,25.0,0.15,Credit Card,63.75,36.0,27.75,February
+ORD0217,2025-06-12,CUST0019,Ananya Nair,Ahmedabad,West,Notebook Set,Books & Stationery,3,12.0,0.2,Cash on Delivery,28.8,15.0,13.8,June
+ORD0218,2025-07-03,CUST0018,Ishaan Rao,Bengaluru,South,Smart Watch,Electronics,2,95.0,0.15,UPI,161.5,124.0,37.5,July
+ORD0219,2025-03-18,CUST0177,Aisha Reddy,Kochi,South,Running Shoes,Fashion,4,68.0,0.15,Cash on Delivery,231.2,156.0,75.2,March
+ORD0220,2025-08-18,CUST0072,Aisha Reddy,Kolkata,East,Cotton T-Shirt,Fashion,2,20.0,0.1,Credit Card,36.0,18.0,18.0,August
+ORD0221,2025-05-21,CUST0074,Tara Menon,Bengaluru,South,Desk Lamp,Home & Kitchen,3,28.0,0.2,Credit Card,67.2,45.0,22.2,May
+ORD0222,2025-01-25,CUST0036,Meera Iyer,Hyderabad,South,Running Shoes,Fashion,2,68.0,0.05,UPI,129.2,78.0,51.2,January
+ORD0223,2025-05-02,CUST0030,Neil Kapoor,Hyderabad,South,Yoga Mat,Sports,1,25.0,0.05,Net Banking,23.75,12.0,11.75,May
+ORD0224,2025-09-23,CUST0044,Tara Menon,Mumbai,West,Bluetooth Headphones,Electronics,2,45.0,0.15,Cash on Delivery,76.5,54.0,22.5,September
+ORD0225,2025-05-06,CUST0051,Meera Iyer,Chennai,South,Smart Watch,Electronics,4,95.0,0.0,Credit Card,380.0,248.0,132.0,May
+ORD0226,2025-01-21,CUST0085,Kiara Joshi,Chennai,South,Smart Watch,Electronics,1,95.0,0.0,Credit Card,95.0,62.0,33.0,January
+ORD0227,2025-02-02,CUST0173,Sara Khan,Delhi,North,Desk Lamp,Home & Kitchen,3,28.0,0.05,UPI,79.8,45.0,34.8,February
+ORD0228,2025-03-27,CUST0046,Aarav Sharma,Mumbai,West,Cotton T-Shirt,Fashion,2,20.0,0.15,Cash on Delivery,34.0,18.0,16.0,March
+ORD0229,2025-10-10,CUST0163,Dev Malhotra,Mumbai,West,Desk Organizer,Books & Stationery,3,22.0,0.2,Net Banking,52.8,30.0,22.8,October
+ORD0230,2025-08-03,CUST0013,Dev Malhotra,Chennai,South,USB-C Hub,Electronics,4,32.0,0.0,Credit Card,128.0,76.0,52.0,August
+ORD0231,2025-06-05,CUST0018,Ishaan Rao,Jaipur,North,Cricket Bat,Sports,3,48.0,0.1,Credit Card,129.6,87.0,42.6,June
+ORD0232,2025-07-10,CUST0030,Neil Kapoor,Bengaluru,South,Smart Watch,Electronics,2,95.0,0.0,Cash on Delivery,190.0,124.0,66.0,July
+ORD0233,2025-05-17,CUST0106,Aarav Sharma,Pune,West,Dumbbell Set,Sports,3,55.0,0.0,Credit Card,165.0,102.0,63.0,May
+ORD0234,2025-11-01,CUST0073,Dev Malhotra,Mumbai,West,Dumbbell Set,Sports,1,55.0,0.15,UPI,46.75,34.0,12.75,November
+ORD0235,2025-08-09,CUST0170,Kabir Mehta,Chennai,South,Bluetooth Headphones,Electronics,1,45.0,0.2,UPI,36.0,27.0,9.0,August
+ORD0236,2025-05-21,CUST0048,Ishaan Rao,Mumbai,West,Cricket Bat,Sports,3,48.0,0.0,Credit Card,144.0,87.0,57.0,May
+ORD0237,2025-01-23,CUST0081,Meera Iyer,Mumbai,West,Smart Watch,Electronics,4,95.0,0.15,Cash on Delivery,323.0,248.0,75.0,January
+ORD0238,2025-07-29,CUST0158,Sara Khan,Ahmedabad,West,Running Shoes,Fashion,3,68.0,0.1,UPI,183.6,117.0,66.6,July
+ORD0239,2025-05-02,CUST0045,Neil Kapoor,Delhi,North,USB-C Hub,Electronics,1,32.0,0.2,Cash on Delivery,25.6,19.0,6.6,May
+ORD0240,2025-01-02,CUST0140,Kabir Mehta,Hyderabad,South,Coffee Maker,Home & Kitchen,2,75.0,0.05,Credit Card,142.5,92.0,50.5,January
+ORD0241,2025-05-24,CUST0097,Vivaan Shah,Jaipur,North,Backpack,Fashion,2,42.0,0.0,UPI,84.0,46.0,38.0,May
+ORD0242,2025-03-08,CUST0172,Vivaan Shah,Bengaluru,South,Coffee Maker,Home & Kitchen,4,75.0,0.2,UPI,240.0,184.0,56.0,March
+ORD0243,2025-05-16,CUST0100,Kiara Joshi,Kochi,South,Smart Watch,Electronics,1,95.0,0.0,UPI,95.0,62.0,33.0,May
+ORD0244,2025-05-19,CUST0022,Vivaan Shah,Mumbai,West,Notebook Set,Books & Stationery,1,12.0,0.0,Debit Card,12.0,5.0,7.0,May
+ORD0245,2025-01-27,CUST0084,Arjun Das,Kochi,South,Backpack,Fashion,3,42.0,0.1,UPI,113.4,69.0,44.4,January
+ORD0246,2025-11-03,CUST0178,Dev Malhotra,Mumbai,West,Cricket Bat,Sports,4,48.0,0.15,Credit Card,163.2,116.0,47.2,November
+ORD0247,2025-11-03,CUST0028,Dev Malhotra,Jaipur,North,Notebook Set,Books & Stationery,3,12.0,0.05,UPI,34.2,15.0,19.2,November
+ORD0248,2025-12-07,CUST0062,Diya Patel,Bengaluru,South,Dumbbell Set,Sports,3,55.0,0.1,Debit Card,148.5,102.0,46.5,December
+ORD0249,2025-08-21,CUST0143,Sara Khan,Jaipur,North,Smart Watch,Electronics,1,95.0,0.2,Credit Card,76.0,62.0,14.0,August
+ORD0250,2025-04-15,CUST0116,Rohan Gupta,Ahmedabad,West,Wireless Mouse,Electronics,3,18.0,0.2,UPI,43.2,30.0,13.2,April
+ORD0251,2025-11-17,CUST0012,Aisha Reddy,Hyderabad,South,Backpack,Fashion,4,42.0,0.0,UPI,168.0,92.0,76.0,November
+ORD0252,2025-10-15,CUST0114,Arjun Das,Chennai,South,Running Shoes,Fashion,1,68.0,0.2,UPI,54.4,39.0,15.4,October
+ORD0253,2025-06-01,CUST0131,Rohan Gupta,Ahmedabad,West,Backpack,Fashion,2,42.0,0.1,Credit Card,75.6,46.0,29.6,June
+ORD0254,2025-01-27,CUST0086,Rohan Gupta,Kolkata,East,Desk Organizer,Books & Stationery,3,22.0,0.05,UPI,62.7,30.0,32.7,January
+ORD0255,2025-02-03,CUST0123,Ishaan Rao,Kochi,South,Cricket Bat,Sports,3,48.0,0.0,Credit Card,144.0,87.0,57.0,February
+ORD0256,2025-04-16,CUST0161,Rohan Gupta,Ahmedabad,West,Dumbbell Set,Sports,2,55.0,0.2,Credit Card,88.0,68.0,20.0,April
+ORD0257,2025-10-02,CUST0119,Tara Menon,Mumbai,West,Cotton T-Shirt,Fashion,2,20.0,0.2,Credit Card,32.0,18.0,14.0,October
+ORD0258,2025-09-26,CUST0133,Dev Malhotra,Hyderabad,South,Backpack,Fashion,4,42.0,0.1,Debit Card,151.2,92.0,59.2,September
+ORD0259,2025-08-04,CUST0092,Diya Patel,Ahmedabad,West,Notebook Set,Books & Stationery,2,12.0,0.05,Debit Card,22.8,10.0,12.8,August
+ORD0260,2025-05-27,CUST0062,Diya Patel,Kolkata,East,Backpack,Fashion,2,42.0,0.05,UPI,79.8,46.0,33.8,May
+ORD0261,2025-10-29,CUST0017,Diya Patel,Hyderabad,South,Yoga Mat,Sports,1,25.0,0.1,Debit Card,22.5,12.0,10.5,October
+ORD0262,2025-04-22,CUST0004,Ananya Nair,Jaipur,North,Cotton T-Shirt,Fashion,4,20.0,0.0,Debit Card,80.0,36.0,44.0,April
+ORD0263,2025-12-10,CUST0155,Kabir Mehta,Ahmedabad,West,Smart Watch,Electronics,4,95.0,0.15,UPI,323.0,248.0,75.0,December
+ORD0264,2025-11-14,CUST0050,Kabir Mehta,Ahmedabad,West,USB-C Hub,Electronics,2,32.0,0.0,Debit Card,64.0,38.0,26.0,November
+ORD0265,2025-11-30,CUST0164,Tara Menon,Ahmedabad,West,Smart Watch,Electronics,4,95.0,0.1,Debit Card,342.0,248.0,94.0,November
+ORD0266,2025-10-08,CUST0172,Vivaan Shah,Pune,West,Desk Lamp,Home & Kitchen,3,28.0,0.0,Debit Card,84.0,45.0,39.0,October
+ORD0267,2025-01-24,CUST0058,Dev Malhotra,Ahmedabad,West,Desk Organizer,Books & Stationery,3,22.0,0.05,Debit Card,62.7,30.0,32.7,January
+ORD0268,2025-07-18,CUST0005,Kabir Mehta,Pune,West,Backpack,Fashion,3,42.0,0.2,Debit Card,100.8,69.0,31.8,July
+ORD0269,2025-05-13,CUST0080,Kabir Mehta,Mumbai,West,Desk Organizer,Books & Stationery,4,22.0,0.2,UPI,70.4,40.0,30.4,May
+ORD0270,2025-11-09,CUST0099,Arjun Das,Ahmedabad,West,Coffee Maker,Home & Kitchen,2,75.0,0.1,UPI,135.0,92.0,43.0,November
+ORD0271,2025-10-23,CUST0044,Tara Menon,Chennai,South,Notebook Set,Books & Stationery,4,12.0,0.2,Cash on Delivery,38.4,20.0,18.4,October
+ORD0272,2025-12-08,CUST0177,Aisha Reddy,Bengaluru,South,Dumbbell Set,Sports,4,55.0,0.15,Debit Card,187.0,136.0,51.0,December
+ORD0273,2025-02-08,CUST0087,Aisha Reddy,Kolkata,East,Backpack,Fashion,3,42.0,0.0,Debit Card,126.0,69.0,57.0,February
+ORD0274,2025-08-20,CUST0053,Sara Khan,Hyderabad,South,Smart Watch,Electronics,2,95.0,0.1,Credit Card,171.0,124.0,47.0,August
+ORD0275,2025-04-15,CUST0040,Kiara Joshi,Kolkata,East,Cricket Bat,Sports,2,48.0,0.2,UPI,76.8,58.0,18.8,April
+ORD0276,2025-05-14,CUST0002,Diya Patel,Bengaluru,South,Running Shoes,Fashion,2,68.0,0.15,Cash on Delivery,115.6,78.0,37.6,May
+ORD0277,2025-03-27,CUST0025,Kiara Joshi,Kolkata,East,Dumbbell Set,Sports,3,55.0,0.0,Credit Card,165.0,102.0,63.0,March
+ORD0278,2025-06-14,CUST0180,Neil Kapoor,Delhi,North,USB-C Hub,Electronics,4,32.0,0.0,Credit Card,128.0,76.0,52.0,June
+ORD0279,2025-05-27,CUST0112,Vivaan Shah,Jaipur,North,Notebook Set,Books & Stationery,2,12.0,0.2,UPI,19.2,10.0,9.2,May
+ORD0280,2025-12-09,CUST0025,Kiara Joshi,Pune,West,Dumbbell Set,Sports,1,55.0,0.0,Cash on Delivery,55.0,34.0,21.0,December
+ORD0281,2025-03-23,CUST0120,Neil Kapoor,Chennai,South,Bluetooth Headphones,Electronics,3,45.0,0.15,UPI,114.75,81.0,33.75,March
+ORD0282,2025-02-26,CUST0077,Diya Patel,Pune,West,Water Bottle,Home & Kitchen,1,16.0,0.1,Debit Card,14.4,6.0,8.4,February
+ORD0283,2025-10-18,CUST0118,Dev Malhotra,Bengaluru,South,Desk Organizer,Books & Stationery,1,22.0,0.2,Credit Card,17.6,10.0,7.6,October
+ORD0284,2025-02-08,CUST0018,Ishaan Rao,Kolkata,East,Yoga Mat,Sports,1,25.0,0.2,UPI,20.0,12.0,8.0,February
+ORD0285,2025-04-19,CUST0084,Arjun Das,Mumbai,West,Backpack,Fashion,1,42.0,0.0,Debit Card,42.0,23.0,19.0,April
+ORD0286,2025-10-06,CUST0064,Ananya Nair,Hyderabad,South,Dumbbell Set,Sports,3,55.0,0.15,Cash on Delivery,140.25,102.0,38.25,October
+ORD0287,2025-12-08,CUST0075,Neil Kapoor,Hyderabad,South,Cotton T-Shirt,Fashion,1,20.0,0.15,Cash on Delivery,17.0,9.0,8.0,December
+ORD0288,2025-03-03,CUST0089,Tara Menon,Delhi,North,Notebook Set,Books & Stationery,2,12.0,0.0,Cash on Delivery,24.0,10.0,14.0,March
+ORD0289,2025-12-01,CUST0018,Ishaan Rao,Hyderabad,South,USB-C Hub,Electronics,2,32.0,0.1,UPI,57.6,38.0,19.6,December
+ORD0290,2025-07-06,CUST0010,Kiara Joshi,Delhi,North,Wireless Mouse,Electronics,1,18.0,0.05,Debit Card,17.1,10.0,7.1,July
+ORD0291,2025-02-06,CUST0007,Vivaan Shah,Hyderabad,South,Desk Lamp,Home & Kitchen,3,28.0,0.15,UPI,71.4,45.0,26.4,February
+ORD0292,2025-01-10,CUST0027,Aisha Reddy,Bengaluru,South,Cricket Bat,Sports,2,48.0,0.15,Credit Card,81.6,58.0,23.6,January
+ORD0293,2025-06-15,CUST0148,Dev Malhotra,Bengaluru,South,Bluetooth Headphones,Electronics,2,45.0,0.05,Debit Card,85.5,54.0,31.5,June
+ORD0294,2025-08-03,CUST0047,Diya Patel,Hyderabad,South,Dumbbell Set,Sports,1,55.0,0.1,Debit Card,49.5,34.0,15.5,August
+ORD0295,2025-09-18,CUST0084,Arjun Das,Hyderabad,South,Running Shoes,Fashion,2,68.0,0.0,UPI,136.0,78.0,58.0,September
+ORD0296,2025-08-25,CUST0136,Aarav Sharma,Kochi,South,Bluetooth Headphones,Electronics,4,45.0,0.0,UPI,180.0,108.0,72.0,August
+ORD0297,2025-03-01,CUST0032,Diya Patel,Bengaluru,South,Cricket Bat,Sports,1,48.0,0.05,Net Banking,45.6,29.0,16.6,March
+ORD0298,2025-11-08,CUST0025,Kiara Joshi,Kochi,South,Desk Lamp,Home & Kitchen,1,28.0,0.05,Credit Card,26.6,15.0,11.6,November
+ORD0299,2025-03-09,CUST0158,Sara Khan,Kochi,South,Desk Organizer,Books & Stationery,4,22.0,0.2,UPI,70.4,40.0,30.4,March
+ORD0300,2025-08-14,CUST0040,Kiara Joshi,Chennai,South,Desk Lamp,Home & Kitchen,4,28.0,0.0,Debit Card,112.0,60.0,52.0,August
+ORD0301,2025-01-03,CUST0102,Aisha Reddy,Ahmedabad,West,Water Bottle,Home & Kitchen,2,16.0,0.15,Debit Card,27.2,12.0,15.2,January
+ORD0302,2025-06-19,CUST0005,Kabir Mehta,Pune,West,Wireless Mouse,Electronics,4,18.0,0.1,Credit Card,64.8,40.0,24.8,June
+ORD0303,2025-08-15,CUST0047,Diya Patel,Delhi,North,Backpack,Fashion,2,42.0,0.15,Cash on Delivery,71.4,46.0,25.4,August
+ORD0304,2025-05-08,CUST0102,Aisha Reddy,Mumbai,West,Running Shoes,Fashion,4,68.0,0.0,Credit Card,272.0,156.0,116.0,May
+ORD0305,2025-03-01,CUST0057,Aisha Reddy,Chennai,South,Water Bottle,Home & Kitchen,3,16.0,0.15,UPI,40.8,18.0,22.8,March
+ORD0306,2025-05-13,CUST0001,Aarav Sharma,Bengaluru,South,Smart Watch,Electronics,3,95.0,0.2,Debit Card,228.0,186.0,42.0,May
+ORD0307,2025-10-12,CUST0031,Aarav Sharma,Jaipur,North,Notebook Set,Books & Stationery,1,12.0,0.05,Credit Card,11.4,5.0,6.4,October
+ORD0308,2025-11-03,CUST0169,Ananya Nair,Chennai,South,Wireless Mouse,Electronics,2,18.0,0.0,Credit Card,36.0,20.0,16.0,November
+ORD0309,2025-06-19,CUST0036,Meera Iyer,Hyderabad,South,Yoga Mat,Sports,1,25.0,0.0,UPI,25.0,12.0,13.0,June
+ORD0310,2025-06-01,CUST0038,Sara Khan,Mumbai,West,Backpack,Fashion,3,42.0,0.0,UPI,126.0,69.0,57.0,June
+ORD0311,2025-08-26,CUST0155,Kabir Mehta,Mumbai,West,Cotton T-Shirt,Fashion,2,20.0,0.05,UPI,38.0,18.0,20.0,August
+ORD0312,2025-07-11,CUST0065,Kabir Mehta,Hyderabad,South,Smart Watch,Electronics,4,95.0,0.1,Unknown,342.0,248.0,94.0,July
+ORD0313,2025-10-20,CUST0160,Kiara Joshi,Bengaluru,South,Notebook Set,Books & Stationery,3,12.0,0.0,UPI,36.0,15.0,21.0,October
+ORD0314,2025-01-19,CUST0021,Meera Iyer,Chennai,South,Desk Lamp,Home & Kitchen,2,28.0,0.0,Cash on Delivery,56.0,30.0,26.0,January
+ORD0315,2025-12-18,CUST0136,Aarav Sharma,Mumbai,West,Cricket Bat,Sports,3,48.0,0.1,Net Banking,129.6,87.0,42.6,December
+ORD0316,2025-06-11,CUST0008,Sara Khan,Delhi,North,Backpack,Fashion,1,42.0,0.0,Net Banking,42.0,23.0,19.0,June
+ORD0317,2025-02-01,CUST0104,Tara Menon,Kochi,South,Cricket Bat,Sports,4,48.0,0.0,Net Banking,192.0,116.0,76.0,February
+ORD0318,2025-04-30,CUST0090,Neil Kapoor,Pune,West,Coffee Maker,Home & Kitchen,2,75.0,0.2,Credit Card,120.0,92.0,28.0,April
+ORD0319,2025-10-21,CUST0072,Aisha Reddy,Ahmedabad,West,Water Bottle,Home & Kitchen,2,16.0,0.0,UPI,32.0,12.0,20.0,October
+ORD0320,2025-03-21,CUST0035,Kabir Mehta,Kochi,South,Bluetooth Headphones,Electronics,4,45.0,0.2,Credit Card,144.0,108.0,36.0,March
+ORD0321,2025-07-30,CUST0065,Kabir Mehta,Kolkata,East,Backpack,Fashion,2,42.0,0.05,Debit Card,79.8,46.0,33.8,July
+ORD0322,2025-05-19,CUST0167,Diya Patel,Jaipur,North,Notebook Set,Books & Stationery,3,12.0,0.05,UPI,34.2,15.0,19.2,May
+ORD0323,2025-04-09,CUST0082,Vivaan Shah,Kochi,South,Water Bottle,Home & Kitchen,2,16.0,0.05,Debit Card,30.4,12.0,18.4,April
+ORD0324,2025-05-08,CUST0100,Kiara Joshi,Hyderabad,South,Cotton T-Shirt,Fashion,4,20.0,0.05,Credit Card,76.0,36.0,40.0,May
+ORD0325,2025-07-14,CUST0018,Ishaan Rao,Hyderabad,South,USB-C Hub,Electronics,3,32.0,0.15,Credit Card,81.6,57.0,24.6,July
+ORD0326,2025-11-12,CUST0039,Arjun Das,Ahmedabad,West,Water Bottle,Home & Kitchen,4,16.0,0.15,UPI,54.4,24.0,30.4,November
+ORD0327,2025-07-12,CUST0149,Tara Menon,Kochi,South,Notebook Set,Books & Stationery,1,12.0,0.1,Debit Card,10.8,5.0,5.8,July
+ORD0328,2025-12-29,CUST0010,Kiara Joshi,Kolkata,East,Desk Organizer,Books & Stationery,4,22.0,0.05,Net Banking,83.6,40.0,43.6,December
+ORD0329,2025-12-03,CUST0105,Neil Kapoor,Kochi,South,Wireless Mouse,Electronics,3,18.0,0.0,Debit Card,54.0,30.0,24.0,December
+ORD0330,2025-11-30,CUST0102,Aisha Reddy,Bengaluru,South,Wireless Mouse,Electronics,2,18.0,0.15,Cash on Delivery,30.6,20.0,10.6,November
+ORD0331,2025-03-29,CUST0090,Neil Kapoor,Delhi,North,Backpack,Fashion,2,42.0,0.0,Cash on Delivery,84.0,46.0,38.0,March
+ORD0332,2025-12-08,CUST0060,Neil Kapoor,Jaipur,North,Notebook Set,Books & Stationery,4,12.0,0.05,Credit Card,45.6,20.0,25.6,December
+ORD0333,2025-01-22,CUST0049,Ananya Nair,Kolkata,East,USB-C Hub,Electronics,2,32.0,0.15,Credit Card,54.4,38.0,16.4,January
+ORD0334,2025-03-20,CUST0097,Vivaan Shah,Delhi,North,Desk Organizer,Books & Stationery,1,22.0,0.2,Cash on Delivery,17.6,10.0,7.6,March
+ORD0335,2025-11-07,CUST0034,Ananya Nair,Kochi,South,Water Bottle,Home & Kitchen,4,16.0,0.2,Credit Card,51.2,24.0,27.2,November
+ORD0336,2025-02-12,CUST0019,Ananya Nair,Hyderabad,South,Cricket Bat,Sports,3,48.0,0.05,Credit Card,136.8,87.0,49.8,February
+ORD0337,2025-08-21,CUST0177,Aisha Reddy,Ahmedabad,West,Desk Lamp,Home & Kitchen,4,28.0,0.05,Credit Card,106.4,60.0,46.4,August
+ORD0338,2025-02-16,CUST0076,Aarav Sharma,Mumbai,West,Bluetooth Headphones,Electronics,4,45.0,0.15,Cash on Delivery,153.0,108.0,45.0,February
+ORD0339,2025-01-26,CUST0052,Vivaan Shah,Ahmedabad,West,Cotton T-Shirt,Fashion,3,20.0,0.2,UPI,48.0,27.0,21.0,January
+ORD0340,2025-12-10,CUST0094,Ananya Nair,Pune,West,Backpack,Fashion,2,42.0,0.15,UPI,71.4,46.0,25.4,December
+ORD0341,2025-08-17,CUST0121,Aarav Sharma,Mumbai,West,Running Shoes,Fashion,4,68.0,0.1,UPI,244.8,156.0,88.8,August
+ORD0342,2025-08-01,CUST0084,Arjun Das,Kochi,South,Coffee Maker,Home & Kitchen,4,75.0,0.0,UPI,300.0,184.0,116.0,August
+ORD0343,2025-07-29,CUST0034,Ananya Nair,Chennai,South,Running Shoes,Fashion,1,68.0,0.0,Net Banking,68.0,39.0,29.0,July
+ORD0344,2025-03-14,CUST0073,Dev Malhotra,Delhi,North,Cricket Bat,Sports,2,48.0,0.2,UPI,76.8,58.0,18.8,March
+ORD0345,2025-08-01,CUST0118,Dev Malhotra,Kochi,South,Notebook Set,Books & Stationery,4,12.0,0.1,Credit Card,43.2,20.0,23.2,August
+ORD0346,2025-02-18,CUST0078,Ishaan Rao,Hyderabad,South,Wireless Mouse,Electronics,1,18.0,0.1,Net Banking,16.2,10.0,6.2,February
+ORD0347,2025-06-24,CUST0173,Sara Khan,Kolkata,East,Wireless Mouse,Electronics,1,18.0,0.15,UPI,15.3,10.0,5.3,June
+ORD0348,2025-07-10,CUST0163,Dev Malhotra,Hyderabad,South,Wireless Mouse,Electronics,2,18.0,0.2,Cash on Delivery,28.8,20.0,8.8,July
+ORD0349,2025-11-29,CUST0022,Vivaan Shah,Delhi,North,Wireless Mouse,Electronics,1,18.0,0.2,UPI,14.4,10.0,4.4,November
+ORD0350,2025-09-21,CUST0097,Vivaan Shah,Bengaluru,South,Notebook Set,Books & Stationery,4,12.0,0.1,Credit Card,43.2,20.0,23.2,September
+ORD0351,2025-10-17,CUST0081,Meera Iyer,Kochi,South,Wireless Mouse,Electronics,1,18.0,0.2,UPI,14.4,10.0,4.4,October
+ORD0352,2025-10-16,CUST0035,Kabir Mehta,Pune,West,Cotton T-Shirt,Fashion,1,20.0,0.2,UPI,16.0,9.0,7.0,October
+ORD0353,2025-09-03,CUST0157,Vivaan Shah,Mumbai,West,Yoga Mat,Sports,3,25.0,0.15,Net Banking,63.75,36.0,27.75,September
+ORD0354,2025-08-14,CUST0152,Diya Patel,Hyderabad,South,Desk Organizer,Books & Stationery,3,22.0,0.0,Cash on Delivery,66.0,30.0,36.0,August
+ORD0355,2025-04-20,CUST0099,Arjun Das,Hyderabad,South,Water Bottle,Home & Kitchen,4,16.0,0.2,Net Banking,51.2,24.0,27.2,April
+ORD0356,2025-06-09,CUST0127,Vivaan Shah,Ahmedabad,West,Coffee Maker,Home & Kitchen,2,75.0,0.05,Credit Card,142.5,92.0,50.5,June
+ORD0357,2025-04-13,CUST0066,Meera Iyer,Mumbai,West,Running Shoes,Fashion,1,68.0,0.0,UPI,68.0,39.0,29.0,April
+ORD0358,2025-07-27,CUST0141,Meera Iyer,Ahmedabad,West,Backpack,Fashion,1,42.0,0.2,Debit Card,33.6,23.0,10.6,July
+ORD0359,2025-02-01,CUST0007,Vivaan Shah,Hyderabad,South,USB-C Hub,Electronics,4,32.0,0.0,Net Banking,128.0,76.0,52.0,February
+ORD0360,2025-10-26,CUST0040,Kiara Joshi,Hyderabad,South,Coffee Maker,Home & Kitchen,3,75.0,0.2,Net Banking,180.0,138.0,42.0,October
+ORD0361,2025-01-15,CUST0043,Dev Malhotra,Pune,West,Wireless Mouse,Electronics,2,18.0,0.0,UPI,36.0,20.0,16.0,January
+ORD0362,2025-02-24,CUST0036,Meera Iyer,Mumbai,West,Water Bottle,Home & Kitchen,2,16.0,0.2,Credit Card,25.6,12.0,13.6,February
+ORD0363,2025-08-29,CUST0113,Sara Khan,Ahmedabad,West,Smart Watch,Electronics,3,95.0,0.15,Debit Card,242.25,186.0,56.25,August
+ORD0364,2025-08-26,CUST0156,Meera Iyer,Kolkata,East,Desk Organizer,Books & Stationery,1,22.0,0.05,UPI,20.9,10.0,10.9,August
+ORD0365,2025-06-22,CUST0041,Rohan Gupta,Chennai,South,Backpack,Fashion,3,42.0,0.2,Credit Card,100.8,69.0,31.8,June
+ORD0366,2025-04-29,CUST0139,Ananya Nair,Mumbai,West,Water Bottle,Home & Kitchen,2,16.0,0.0,UPI,32.0,12.0,20.0,April
+ORD0367,2025-03-09,CUST0118,Dev Malhotra,Mumbai,West,Yoga Mat,Sports,1,25.0,0.05,UPI,23.75,12.0,11.75,March
+ORD0368,2025-10-08,CUST0130,Kiara Joshi,Kochi,South,USB-C Hub,Electronics,3,32.0,0.2,UPI,76.8,57.0,19.8,October
+ORD0369,2025-10-28,CUST0020,Kabir Mehta,Pune,West,Coffee Maker,Home & Kitchen,3,75.0,0.1,Credit Card,202.5,138.0,64.5,October
+ORD0370,2025-12-08,CUST0079,Ananya Nair,Delhi,North,Desk Organizer,Books & Stationery,1,22.0,0.05,Credit Card,20.9,10.0,10.9,December
+ORD0371,2025-12-03,CUST0076,Aarav Sharma,Kochi,South,Bluetooth Headphones,Electronics,3,45.0,0.1,UPI,121.5,81.0,40.5,December
+ORD0372,2025-09-20,CUST0115,Kiara Joshi,Kolkata,East,Wireless Mouse,Electronics,3,18.0,0.2,Credit Card,43.2,30.0,13.2,September
+ORD0373,2025-06-30,CUST0162,Aisha Reddy,Delhi,North,Coffee Maker,Home & Kitchen,3,75.0,0.0,Cash on Delivery,225.0,138.0,87.0,June
+ORD0374,2025-09-20,CUST0117,Aisha Reddy,Ahmedabad,West,Dumbbell Set,Sports,4,55.0,0.05,Debit Card,209.0,136.0,73.0,September
+ORD0375,2025-03-12,CUST0155,Kabir Mehta,Ahmedabad,West,Desk Lamp,Home & Kitchen,2,28.0,0.05,Debit Card,53.2,30.0,23.2,March
+ORD0376,2025-10-11,CUST0121,Aarav Sharma,Kochi,South,Desk Organizer,Books & Stationery,3,22.0,0.05,Credit Card,62.7,30.0,32.7,October
+ORD0377,2025-08-18,CUST0147,Aisha Reddy,Hyderabad,South,Coffee Maker,Home & Kitchen,1,75.0,0.15,Credit Card,63.75,46.0,17.75,August
+ORD0378,2025-07-14,CUST0039,Arjun Das,Pune,West,Dumbbell Set,Sports,2,55.0,0.0,UPI,110.0,68.0,42.0,July
+ORD0379,2025-05-17,CUST0113,Sara Khan,Mumbai,West,Dumbbell Set,Sports,1,55.0,0.2,UPI,44.0,34.0,10.0,May
+ORD0380,2025-07-25,CUST0020,Kabir Mehta,Bengaluru,South,Desk Organizer,Books & Stationery,4,22.0,0.0,UPI,88.0,40.0,48.0,July
+ORD0381,2025-05-25,CUST0053,Sara Khan,Hyderabad,South,Coffee Maker,Home & Kitchen,1,75.0,0.2,Debit Card,60.0,46.0,14.0,May
+ORD0382,2025-03-03,CUST0128,Sara Khan,Jaipur,North,USB-C Hub,Electronics,4,32.0,0.05,Credit Card,121.6,76.0,45.6,March
+ORD0383,2025-10-20,CUST0027,Aisha Reddy,Hyderabad,South,Cotton T-Shirt,Fashion,1,20.0,0.0,UPI,20.0,9.0,11.0,October
+ORD0384,2025-09-16,CUST0100,Kiara Joshi,Jaipur,North,Yoga Mat,Sports,1,25.0,0.0,Credit Card,25.0,12.0,13.0,September
+ORD0385,2025-03-29,CUST0141,Meera Iyer,Pune,West,Dumbbell Set,Sports,1,55.0,0.15,Credit Card,46.75,34.0,12.75,March
+ORD0386,2025-06-10,CUST0148,Dev Malhotra,Delhi,North,Smart Watch,Electronics,2,95.0,0.05,UPI,180.5,124.0,56.5,June
+ORD0387,2025-03-26,CUST0085,Kiara Joshi,Hyderabad,South,Running Shoes,Fashion,3,68.0,0.0,Debit Card,204.0,117.0,87.0,March
+ORD0388,2025-03-05,CUST0057,Aisha Reddy,Mumbai,West,Cotton T-Shirt,Fashion,2,20.0,0.0,Credit Card,40.0,18.0,22.0,March
+ORD0389,2025-09-13,CUST0055,Kiara Joshi,Jaipur,North,Running Shoes,Fashion,4,68.0,0.0,Debit Card,272.0,156.0,116.0,September
+ORD0390,2025-01-22,CUST0168,Ishaan Rao,Hyderabad,South,Coffee Maker,Home & Kitchen,3,75.0,0.1,Cash on Delivery,202.5,138.0,64.5,January
+ORD0391,2025-08-16,CUST0180,Neil Kapoor,Chennai,South,Desk Lamp,Home & Kitchen,2,28.0,0.2,Cash on Delivery,44.8,30.0,14.8,August
+ORD0392,2025-07-04,CUST0143,Sara Khan,Hyderabad,South,Backpack,Fashion,4,42.0,0.0,UPI,168.0,92.0,76.0,July
+ORD0393,2025-07-31,CUST0086,Rohan Gupta,Chennai,South,Coffee Maker,Home & Kitchen,2,75.0,0.05,Credit Card,142.5,92.0,50.5,July
+ORD0394,2025-10-06,CUST0100,Kiara Joshi,Kolkata,East,Cricket Bat,Sports,4,48.0,0.0,UPI,192.0,116.0,76.0,October
+ORD0395,2025-03-13,CUST0143,Sara Khan,Bengaluru,South,Cricket Bat,Sports,4,48.0,0.2,Cash on Delivery,153.6,116.0,37.6,March
+ORD0396,2025-02-13,CUST0161,Rohan Gupta,Mumbai,West,Cotton T-Shirt,Fashion,1,20.0,0.05,UPI,19.0,9.0,10.0,February
+ORD0397,2025-10-28,CUST0110,Kabir Mehta,Kolkata,East,Desk Organizer,Books & Stationery,2,22.0,0.05,Credit Card,41.8,20.0,21.8,October
+ORD0398,2025-08-13,CUST0054,Arjun Das,Delhi,North,USB-C Hub,Electronics,1,32.0,0.0,UPI,32.0,19.0,13.0,August
+ORD0399,2025-08-18,CUST0171,Meera Iyer,Ahmedabad,West,Backpack,Fashion,1,42.0,0.2,Debit Card,33.6,23.0,10.6,August
+ORD0400,2025-09-02,CUST0035,Kabir Mehta,Ahmedabad,West,USB-C Hub,Electronics,1,32.0,0.15,UPI,27.2,19.0,8.2,September
+ORD0401,2025-12-03,CUST0165,Neil Kapoor,Ahmedabad,West,USB-C Hub,Electronics,2,32.0,0.15,Cash on Delivery,54.4,38.0,16.4,December
+ORD0402,2025-06-03,CUST0043,Dev Malhotra,Kochi,South,Cotton T-Shirt,Fashion,2,20.0,0.2,UPI,32.0,18.0,14.0,June
+ORD0403,2025-01-02,CUST0078,Ishaan Rao,Kochi,South,Backpack,Fashion,3,42.0,0.0,Debit Card,126.0,69.0,57.0,January
+ORD0404,2025-08-11,CUST0139,Ananya Nair,Pune,West,Running Shoes,Fashion,3,68.0,0.2,UPI,163.2,117.0,46.2,August
+ORD0405,2025-09-04,CUST0001,Aarav Sharma,Pune,West,Water Bottle,Home & Kitchen,2,16.0,0.2,UPI,25.6,12.0,13.6,September
+ORD0406,2025-03-18,CUST0038,Sara Khan,Jaipur,North,Coffee Maker,Home & Kitchen,3,75.0,0.15,UPI,191.25,138.0,53.25,March
+ORD0407,2025-02-21,CUST0072,Aisha Reddy,Hyderabad,South,Dumbbell Set,Sports,1,55.0,0.05,UPI,52.25,34.0,18.25,February
+ORD0408,2025-03-05,CUST0036,Meera Iyer,Pune,West,Backpack,Fashion,2,42.0,0.05,Cash on Delivery,79.8,46.0,33.8,March
+ORD0409,2025-07-12,CUST0116,Rohan Gupta,Ahmedabad,West,Yoga Mat,Sports,1,25.0,0.2,Credit Card,20.0,12.0,8.0,July
+ORD0410,2025-08-27,CUST0073,Dev Malhotra,Delhi,North,Notebook Set,Books & Stationery,1,12.0,0.0,Debit Card,12.0,5.0,7.0,August
+ORD0411,2025-02-01,CUST0136,Aarav Sharma,Kochi,South,Bluetooth Headphones,Electronics,2,45.0,0.05,UPI,85.5,54.0,31.5,February
+ORD0412,2025-03-05,CUST0034,Ananya Nair,Chennai,South,Backpack,Fashion,1,42.0,0.0,Cash on Delivery,42.0,23.0,19.0,March
+ORD0413,2025-03-19,CUST0164,Tara Menon,Pune,West,Cricket Bat,Sports,3,48.0,0.0,UPI,144.0,87.0,57.0,March
+ORD0414,2025-02-13,CUST0046,Aarav Sharma,Delhi,North,USB-C Hub,Electronics,1,32.0,0.2,Credit Card,25.6,19.0,6.6,February
+ORD0415,2025-12-06,CUST0041,Rohan Gupta,Chennai,South,Cricket Bat,Sports,3,48.0,0.05,UPI,136.8,87.0,49.8,December
+ORD0416,2025-02-01,CUST0030,Neil Kapoor,Ahmedabad,West,Desk Lamp,Home & Kitchen,2,28.0,0.15,UPI,47.6,30.0,17.6,February
+ORD0417,2025-05-24,CUST0166,Aarav Sharma,Kolkata,East,Cricket Bat,Sports,1,48.0,0.2,UPI,38.4,29.0,9.4,May
+ORD0418,2025-07-10,CUST0010,Kiara Joshi,Jaipur,North,Notebook Set,Books & Stationery,3,12.0,0.0,Debit Card,36.0,15.0,21.0,July
+ORD0419,2025-07-16,CUST0137,Diya Patel,Kolkata,East,Bluetooth Headphones,Electronics,1,45.0,0.15,Net Banking,38.25,27.0,11.25,July
+ORD0420,2025-02-08,CUST0132,Aisha Reddy,Kochi,South,Backpack,Fashion,1,42.0,0.2,Credit Card,33.6,23.0,10.6,February
+ORD0421,2025-12-26,CUST0135,Neil Kapoor,Bengaluru,South,Cricket Bat,Sports,1,48.0,0.15,UPI,40.8,29.0,11.8,December
+ORD0422,2025-06-04,CUST0022,Vivaan Shah,Kochi,South,Smart Watch,Electronics,2,95.0,0.1,Credit Card,171.0,124.0,47.0,June
+ORD0423,2025-07-04,CUST0105,Neil Kapoor,Jaipur,North,Running Shoes,Fashion,4,68.0,0.15,Cash on Delivery,231.2,156.0,75.2,July
+ORD0424,2025-10-19,CUST0045,Neil Kapoor,Ahmedabad,West,Dumbbell Set,Sports,2,55.0,0.15,Credit Card,93.5,68.0,25.5,October
+ORD0425,2025-10-18,CUST0034,Ananya Nair,Hyderabad,South,Dumbbell Set,Sports,2,55.0,0.2,Debit Card,88.0,68.0,20.0,October
+ORD0426,2025-10-25,CUST0166,Aarav Sharma,Mumbai,West,Desk Organizer,Books & Stationery,2,22.0,0.05,Debit Card,41.8,20.0,21.8,October
+ORD0427,2025-08-29,CUST0086,Rohan Gupta,Bengaluru,South,Desk Organizer,Books & Stationery,1,22.0,0.0,Credit Card,22.0,10.0,12.0,August
+ORD0428,2025-08-13,CUST0158,Sara Khan,Bengaluru,South,Cotton T-Shirt,Fashion,3,20.0,0.15,Credit Card,51.0,27.0,24.0,August
+ORD0429,2025-08-11,CUST0177,Aisha Reddy,Chennai,South,Notebook Set,Books & Stationery,4,12.0,0.0,Debit Card,48.0,20.0,28.0,August
+ORD0430,2025-03-17,CUST0061,Aarav Sharma,Delhi,North,Desk Lamp,Home & Kitchen,2,28.0,0.1,Cash on Delivery,50.4,30.0,20.4,March
+ORD0431,2025-12-13,CUST0005,Kabir Mehta,Chennai,South,Smart Watch,Electronics,4,95.0,0.15,Credit Card,323.0,248.0,75.0,December
+ORD0432,2025-08-09,CUST0090,Neil Kapoor,Chennai,South,Wireless Mouse,Electronics,2,18.0,0.05,Cash on Delivery,34.2,20.0,14.2,August
+ORD0433,2025-10-01,CUST0006,Meera Iyer,Jaipur,North,Running Shoes,Fashion,2,68.0,0.2,UPI,108.8,78.0,30.8,October
+ORD0434,2025-05-12,CUST0135,Neil Kapoor,Pune,West,Smart Watch,Electronics,3,95.0,0.2,Debit Card,228.0,186.0,42.0,May
+ORD0435,2025-09-26,CUST0160,Kiara Joshi,Delhi,North,Smart Watch,Electronics,3,95.0,0.1,Debit Card,256.5,186.0,70.5,September
+ORD0436,2025-10-19,CUST0045,Neil Kapoor,Ahmedabad,West,Smart Watch,Electronics,2,95.0,0.0,Net Banking,190.0,124.0,66.0,October
+ORD0437,2025-06-11,CUST0128,Sara Khan,Mumbai,West,Desk Lamp,Home & Kitchen,2,28.0,0.15,Credit Card,47.6,30.0,17.6,June
+ORD0438,2025-02-07,CUST0086,Rohan Gupta,Mumbai,West,Backpack,Fashion,1,42.0,0.1,UPI,37.8,23.0,14.8,February
+ORD0439,2025-01-07,CUST0160,Kiara Joshi,Jaipur,North,Cricket Bat,Sports,1,48.0,0.05,Credit Card,45.6,29.0,16.6,January
+ORD0440,2025-02-16,CUST0026,Rohan Gupta,Delhi,North,Desk Organizer,Books & Stationery,1,22.0,0.2,Net Banking,17.6,10.0,7.6,February
+ORD0441,2025-10-29,CUST0060,Neil Kapoor,Jaipur,North,USB-C Hub,Electronics,2,32.0,0.0,UPI,64.0,38.0,26.0,October
+ORD0442,2025-03-10,CUST0022,Vivaan Shah,Hyderabad,South,Bluetooth Headphones,Electronics,1,45.0,0.2,UPI,36.0,27.0,9.0,March
+ORD0443,2025-01-11,CUST0024,Arjun Das,Pune,West,Cricket Bat,Sports,3,48.0,0.1,Debit Card,129.6,87.0,42.6,January
+ORD0444,2025-01-14,CUST0114,Arjun Das,Chennai,South,Notebook Set,Books & Stationery,2,12.0,0.1,Credit Card,21.6,10.0,11.6,January
+ORD0445,2025-12-09,CUST0129,Arjun Das,Chennai,South,Backpack,Fashion,3,42.0,0.05,Credit Card,119.7,69.0,50.7,December
+ORD0446,2025-01-25,CUST0031,Aarav Sharma,Chennai,South,Dumbbell Set,Sports,4,55.0,0.0,UPI,220.0,136.0,84.0,January
+ORD0447,2025-10-03,CUST0045,Neil Kapoor,Ahmedabad,West,Cricket Bat,Sports,3,48.0,0.0,Debit Card,144.0,87.0,57.0,October
+ORD0448,2025-08-24,CUST0155,Kabir Mehta,Jaipur,North,Bluetooth Headphones,Electronics,4,45.0,0.15,UPI,153.0,108.0,45.0,August
+ORD0449,2025-10-02,CUST0039,Arjun Das,Chennai,South,Yoga Mat,Sports,3,25.0,0.2,UPI,60.0,36.0,24.0,October
+ORD0450,2025-12-26,CUST0103,Dev Malhotra,Delhi,North,Cotton T-Shirt,Fashion,2,20.0,0.1,Debit Card,36.0,18.0,18.0,December
+ORD0451,2025-06-12,CUST0110,Kabir Mehta,Mumbai,West,Desk Lamp,Home & Kitchen,4,28.0,0.0,Debit Card,112.0,60.0,52.0,June
+ORD0452,2025-08-14,CUST0122,Diya Patel,Pune,West,Yoga Mat,Sports,3,25.0,0.0,Credit Card,75.0,36.0,39.0,August
+ORD0453,2025-01-19,CUST0074,Tara Menon,Chennai,South,Bluetooth Headphones,Electronics,4,45.0,0.0,Credit Card,180.0,108.0,72.0,January
+ORD0454,2025-10-31,CUST0134,Tara Menon,Ahmedabad,West,Smart Watch,Electronics,4,95.0,0.15,Credit Card,323.0,248.0,75.0,October
+ORD0455,2025-01-14,CUST0137,Diya Patel,Kochi,South,Coffee Maker,Home & Kitchen,3,75.0,0.05,Debit Card,213.75,138.0,75.75,January
+ORD0456,2025-09-21,CUST0168,Ishaan Rao,Kochi,South,Coffee Maker,Home & Kitchen,4,75.0,0.1,Debit Card,270.0,184.0,86.0,September
+ORD0457,2025-12-31,CUST0133,Dev Malhotra,Mumbai,West,Bluetooth Headphones,Electronics,2,45.0,0.1,Credit Card,81.0,54.0,27.0,December
+ORD0458,2025-07-07,CUST0166,Aarav Sharma,Hyderabad,South,Coffee Maker,Home & Kitchen,3,75.0,0.05,Net Banking,213.75,138.0,75.75,July
+ORD0459,2025-07-07,CUST0082,Vivaan Shah,Pune,West,USB-C Hub,Electronics,2,32.0,0.0,UPI,64.0,38.0,26.0,July
+ORD0460,2025-08-03,CUST0001,Aarav Sharma,Kolkata,East,Backpack,Fashion,2,42.0,0.15,Debit Card,71.4,46.0,25.4,August
+ORD0461,2025-09-16,CUST0006,Meera Iyer,Delhi,North,Water Bottle,Home & Kitchen,4,16.0,0.0,Net Banking,64.0,24.0,40.0,September
+ORD0462,2025-12-19,CUST0031,Aarav Sharma,Chennai,South,Desk Lamp,Home & Kitchen,1,28.0,0.0,Debit Card,28.0,15.0,13.0,December
+ORD0463,2025-04-23,CUST0075,Neil Kapoor,Delhi,North,Dumbbell Set,Sports,1,55.0,0.0,Cash on Delivery,55.0,34.0,21.0,April
+ORD0464,2025-12-11,CUST0091,Aarav Sharma,Mumbai,West,Dumbbell Set,Sports,2,55.0,0.2,Net Banking,88.0,68.0,20.0,December
+ORD0465,2025-10-22,CUST0041,Rohan Gupta,Ahmedabad,West,Cotton T-Shirt,Fashion,2,20.0,0.0,UPI,40.0,18.0,22.0,October
+ORD0466,2025-08-22,CUST0105,Neil Kapoor,Ahmedabad,West,Desk Organizer,Books & Stationery,1,22.0,0.2,Credit Card,17.6,10.0,7.6,August
+ORD0467,2025-05-05,CUST0116,Rohan Gupta,Ahmedabad,West,Cricket Bat,Sports,2,48.0,0.2,UPI,76.8,58.0,18.8,May
+ORD0468,2025-05-19,CUST0096,Meera Iyer,Kolkata,East,Cricket Bat,Sports,1,48.0,0.0,Credit Card,48.0,29.0,19.0,May
+ORD0469,2025-03-30,CUST0178,Dev Malhotra,Chennai,South,Desk Organizer,Books & Stationery,4,22.0,0.2,Cash on Delivery,70.4,40.0,30.4,March
+ORD0470,2025-12-17,CUST0049,Ananya Nair,Bengaluru,South,Cotton T-Shirt,Fashion,3,20.0,0.1,Credit Card,54.0,27.0,27.0,December
+ORD0471,2025-03-05,CUST0091,Aarav Sharma,Pune,West,Desk Lamp,Home & Kitchen,2,28.0,0.05,Debit Card,53.2,30.0,23.2,March
+ORD0472,2025-10-22,CUST0061,Aarav Sharma,Chennai,South,Cotton T-Shirt,Fashion,3,20.0,0.0,UPI,60.0,27.0,33.0,October
+ORD0473,2025-07-14,CUST0154,Ananya Nair,Kochi,South,Backpack,Fashion,1,42.0,0.0,Debit Card,42.0,23.0,19.0,July
+ORD0474,2025-12-26,CUST0100,Kiara Joshi,Mumbai,West,Wireless Mouse,Electronics,4,18.0,0.0,UPI,72.0,40.0,32.0,December
+ORD0475,2025-04-04,CUST0119,Tara Menon,Jaipur,North,Cotton T-Shirt,Fashion,3,20.0,0.0,UPI,60.0,27.0,33.0,April
+ORD0476,2025-12-03,CUST0105,Neil Kapoor,Jaipur,North,Wireless Mouse,Electronics,1,18.0,0.2,UPI,14.4,10.0,4.4,December
+ORD0477,2025-07-09,CUST0110,Kabir Mehta,Delhi,North,Backpack,Fashion,3,42.0,0.05,UPI,119.7,69.0,50.7,July
+ORD0478,2025-06-14,CUST0145,Kiara Joshi,Kolkata,East,Notebook Set,Books & Stationery,1,12.0,0.0,UPI,12.0,5.0,7.0,June
+ORD0479,2025-08-05,CUST0163,Dev Malhotra,Hyderabad,South,Water Bottle,Home & Kitchen,3,16.0,0.0,UPI,48.0,18.0,30.0,August
+ORD0480,2025-10-23,CUST0119,Tara Menon,Mumbai,West,Yoga Mat,Sports,1,25.0,0.1,Net Banking,22.5,12.0,10.5,October
+ORD0481,2025-11-15,CUST0089,Tara Menon,Pune,West,Cotton T-Shirt,Fashion,4,20.0,0.05,UPI,76.0,36.0,40.0,November
+ORD0482,2025-09-28,CUST0041,Rohan Gupta,Ahmedabad,West,Wireless Mouse,Electronics,1,18.0,0.05,Debit Card,17.1,10.0,7.1,September
+ORD0483,2025-05-12,CUST0004,Ananya Nair,Hyderabad,South,Backpack,Fashion,3,42.0,0.1,Debit Card,113.4,69.0,44.4,May
+ORD0484,2025-08-19,CUST0140,Kabir Mehta,Pune,West,Cricket Bat,Sports,1,48.0,0.15,UPI,40.8,29.0,11.8,August
+ORD0485,2025-11-12,CUST0086,Rohan Gupta,Kolkata,East,Desk Lamp,Home & Kitchen,3,28.0,0.0,UPI,84.0,45.0,39.0,November
+ORD0486,2025-11-12,CUST0041,Rohan Gupta,Pune,West,Backpack,Fashion,1,42.0,0.05,UPI,39.9,23.0,16.9,November
+ORD0487,2025-02-20,CUST0149,Tara Menon,Pune,West,Notebook Set,Books & Stationery,2,12.0,0.0,Net Banking,24.0,10.0,14.0,February
+ORD0488,2025-07-14,CUST0004,Ananya Nair,Hyderabad,South,Notebook Set,Books & Stationery,3,12.0,0.2,UPI,28.8,15.0,13.8,July
+ORD0489,2025-11-15,CUST0138,Ishaan Rao,Ahmedabad,West,Desk Organizer,Books & Stationery,1,22.0,0.2,Net Banking,17.6,10.0,7.6,November
+ORD0490,2025-03-11,CUST0100,Kiara Joshi,Ahmedabad,West,Bluetooth Headphones,Electronics,1,45.0,0.2,Debit Card,36.0,27.0,9.0,March
+ORD0491,2025-12-09,CUST0111,Meera Iyer,Chennai,South,Backpack,Fashion,3,42.0,0.1,UPI,113.4,69.0,44.4,December
+ORD0492,2025-08-30,CUST0134,Tara Menon,Ahmedabad,West,Bluetooth Headphones,Electronics,3,45.0,0.15,Cash on Delivery,114.75,81.0,33.75,August
+ORD0493,2025-07-11,CUST0086,Rohan Gupta,Ahmedabad,West,Coffee Maker,Home & Kitchen,3,75.0,0.0,Net Banking,225.0,138.0,87.0,July
+ORD0494,2025-02-17,CUST0132,Aisha Reddy,Bengaluru,South,Running Shoes,Fashion,4,68.0,0.0,UPI,272.0,156.0,116.0,February
+ORD0495,2025-09-23,CUST0084,Arjun Das,Pune,West,Desk Organizer,Books & Stationery,3,22.0,0.15,UPI,56.1,30.0,26.1,September
+ORD0496,2025-12-12,CUST0155,Kabir Mehta,Kolkata,East,Running Shoes,Fashion,1,68.0,0.2,UPI,54.4,39.0,15.4,December
+ORD0497,2025-08-04,CUST0112,Vivaan Shah,Chennai,South,Notebook Set,Books & Stationery,1,12.0,0.0,Debit Card,12.0,5.0,7.0,August
+ORD0498,2025-08-24,CUST0178,Dev Malhotra,Pune,West,USB-C Hub,Electronics,2,32.0,0.0,Debit Card,64.0,38.0,26.0,August
+ORD0499,2025-11-10,CUST0062,Diya Patel,Hyderabad,South,Bluetooth Headphones,Electronics,2,45.0,0.05,Debit Card,85.5,54.0,31.5,November
+ORD0500,2025-02-21,CUST0052,Vivaan Shah,Pune,West,Running Shoes,Fashion,1,68.0,0.2,Credit Card,54.4,39.0,15.4,February
+ORD0501,2025-04-26,CUST0152,Diya Patel,Bengaluru,South,Backpack,Fashion,4,42.0,0.2,Debit Card,134.4,92.0,42.4,April
+ORD0502,2025-03-11,CUST0021,Meera Iyer,Hyderabad,South,Notebook Set,Books & Stationery,3,12.0,0.05,UPI,34.2,15.0,19.2,March
+ORD0503,2025-04-09,CUST0028,Dev Malhotra,Mumbai,West,Yoga Mat,Sports,1,25.0,0.0,UPI,25.0,12.0,13.0,April
+ORD0504,2025-06-15,CUST0026,Rohan Gupta,Delhi,North,Backpack,Fashion,3,42.0,0.05,Credit Card,119.7,69.0,50.7,June
+ORD0505,2025-04-09,CUST0051,Meera Iyer,Chennai,South,Wireless Mouse,Electronics,3,18.0,0.1,Credit Card,48.6,30.0,18.6,April
+ORD0506,2025-04-30,CUST0118,Dev Malhotra,Ahmedabad,West,Bluetooth Headphones,Electronics,2,45.0,0.0,UPI,90.0,54.0,36.0,April
+ORD0507,2025-05-03,CUST0083,Sara Khan,Hyderabad,South,Running Shoes,Fashion,4,68.0,0.15,Credit Card,231.2,156.0,75.2,May
+ORD0508,2025-11-06,CUST0096,Meera Iyer,Delhi,North,Water Bottle,Home & Kitchen,1,16.0,0.0,Credit Card,16.0,6.0,10.0,November
+ORD0509,2025-10-04,CUST0063,Ishaan Rao,Jaipur,North,Backpack,Fashion,3,42.0,0.0,Cash on Delivery,126.0,69.0,57.0,October
+ORD0510,2025-11-01,CUST0170,Kabir Mehta,Hyderabad,South,Wireless Mouse,Electronics,4,18.0,0.1,Debit Card,64.8,40.0,24.8,November
+ORD0511,2025-11-26,CUST0052,Vivaan Shah,Ahmedabad,West,Dumbbell Set,Sports,3,55.0,0.1,Net Banking,148.5,102.0,46.5,November
+ORD0512,2025-12-25,CUST0177,Aisha Reddy,Ahmedabad,West,Wireless Mouse,Electronics,2,18.0,0.05,Credit Card,34.2,20.0,14.2,December
+ORD0513,2025-07-15,CUST0027,Aisha Reddy,Ahmedabad,West,Running Shoes,Fashion,1,68.0,0.2,UPI,54.4,39.0,15.4,July
+ORD0514,2025-01-29,CUST0082,Vivaan Shah,Mumbai,West,Cricket Bat,Sports,3,48.0,0.0,Credit Card,144.0,87.0,57.0,January
+ORD0515,2025-02-25,CUST0177,Aisha Reddy,Delhi,North,Coffee Maker,Home & Kitchen,1,75.0,0.0,UPI,75.0,46.0,29.0,February
+ORD0516,2025-09-22,CUST0171,Meera Iyer,Kochi,South,Smart Watch,Electronics,4,95.0,0.1,UPI,342.0,248.0,94.0,September
+ORD0517,2025-07-19,CUST0077,Diya Patel,Bengaluru,South,Notebook Set,Books & Stationery,3,12.0,0.1,Net Banking,32.4,15.0,17.4,July
+ORD0518,2025-12-22,CUST0047,Diya Patel,Jaipur,North,Coffee Maker,Home & Kitchen,3,75.0,0.2,Credit Card,180.0,138.0,42.0,December
+ORD0519,2025-02-17,CUST0051,Meera Iyer,Chennai,South,Cricket Bat,Sports,4,48.0,0.05,Credit Card,182.4,116.0,66.4,February
+ORD0520,2025-11-29,CUST0176,Rohan Gupta,Delhi,North,USB-C Hub,Electronics,3,32.0,0.0,UPI,96.0,57.0,39.0,November
+ORD0521,2025-05-28,CUST0071,Rohan Gupta,Pune,West,Smart Watch,Electronics,3,95.0,0.15,UPI,242.25,186.0,56.25,May
+ORD0522,2025-07-05,CUST0122,Diya Patel,Hyderabad,South,Smart Watch,Electronics,3,95.0,0.05,UPI,270.75,186.0,84.75,July
+ORD0523,2025-04-21,CUST0130,Kiara Joshi,Chennai,South,Backpack,Fashion,3,42.0,0.05,Cash on Delivery,119.7,69.0,50.7,April
+ORD0524,2025-01-21,CUST0103,Dev Malhotra,Delhi,North,Smart Watch,Electronics,1,95.0,0.2,UPI,76.0,62.0,14.0,January
+ORD0525,2025-09-28,CUST0008,Sara Khan,Pune,West,Coffee Maker,Home & Kitchen,3,75.0,0.0,UPI,225.0,138.0,87.0,September
+ORD0526,2025-09-05,CUST0135,Neil Kapoor,Hyderabad,South,Bluetooth Headphones,Electronics,2,45.0,0.15,Net Banking,76.5,54.0,22.5,September
+ORD0527,2025-03-24,CUST0110,Kabir Mehta,Mumbai,West,Yoga Mat,Sports,2,25.0,0.15,Net Banking,42.5,24.0,18.5,March
+ORD0528,2025-06-28,CUST0062,Diya Patel,Pune,West,USB-C Hub,Electronics,1,32.0,0.1,Credit Card,28.8,19.0,9.8,June
+ORD0529,2025-10-13,CUST0033,Ishaan Rao,Chennai,South,Desk Lamp,Home & Kitchen,2,28.0,0.0,Net Banking,56.0,30.0,26.0,October
+ORD0530,2025-08-09,CUST0048,Ishaan Rao,Delhi,North,Wireless Mouse,Electronics,4,18.0,0.0,UPI,72.0,40.0,32.0,August
+ORD0531,2025-05-03,CUST0050,Kabir Mehta,Jaipur,North,Wireless Mouse,Electronics,2,18.0,0.0,UPI,36.0,20.0,16.0,May
+ORD0532,2025-11-30,CUST0069,Arjun Das,Chennai,South,Running Shoes,Fashion,4,68.0,0.05,UPI,258.4,156.0,102.4,November
+ORD0533,2025-04-30,CUST0017,Diya Patel,Kolkata,East,Wireless Mouse,Electronics,1,18.0,0.0,Debit Card,18.0,10.0,8.0,April
+ORD0534,2025-08-07,CUST0179,Tara Menon,Hyderabad,South,Notebook Set,Books & Stationery,1,12.0,0.1,Credit Card,10.8,5.0,5.8,August
+ORD0535,2025-12-07,CUST0057,Aisha Reddy,Bengaluru,South,Dumbbell Set,Sports,1,55.0,0.15,Cash on Delivery,46.75,34.0,12.75,December
+ORD0536,2025-06-24,CUST0162,Aisha Reddy,Mumbai,West,Backpack,Fashion,1,42.0,0.15,Cash on Delivery,35.7,23.0,12.7,June
+ORD0537,2025-10-06,CUST0056,Rohan Gupta,Bengaluru,South,Notebook Set,Books & Stationery,2,12.0,0.0,Net Banking,24.0,10.0,14.0,October
+ORD0538,2025-06-12,CUST0139,Ananya Nair,Bengaluru,South,Bluetooth Headphones,Electronics,2,45.0,0.1,UPI,81.0,54.0,27.0,June
+ORD0539,2025-09-02,CUST0139,Ananya Nair,Ahmedabad,West,Dumbbell Set,Sports,4,55.0,0.1,Cash on Delivery,198.0,136.0,62.0,September
+ORD0540,2025-05-08,CUST0018,Ishaan Rao,Ahmedabad,West,Cotton T-Shirt,Fashion,4,20.0,0.05,UPI,76.0,36.0,40.0,May
+ORD0541,2025-08-29,CUST0081,Meera Iyer,Chennai,South,Smart Watch,Electronics,4,95.0,0.05,Credit Card,361.0,248.0,113.0,August
+ORD0542,2025-01-18,CUST0159,Arjun Das,Mumbai,West,Cotton T-Shirt,Fashion,4,20.0,0.2,Credit Card,64.0,36.0,28.0,January
+ORD0543,2025-10-04,CUST0060,Neil Kapoor,Ahmedabad,West,Coffee Maker,Home & Kitchen,1,75.0,0.05,UPI,71.25,46.0,25.25,October
+ORD0544,2025-05-17,CUST0091,Aarav Sharma,Bengaluru,South,USB-C Hub,Electronics,4,32.0,0.05,Credit Card,121.6,76.0,45.6,May
+ORD0545,2025-07-21,CUST0075,Neil Kapoor,Chennai,South,Cricket Bat,Sports,4,48.0,0.0,Net Banking,192.0,116.0,76.0,July
+ORD0546,2025-01-03,CUST0142,Vivaan Shah,Chennai,South,Desk Organizer,Books & Stationery,3,22.0,0.2,UPI,52.8,30.0,22.8,January
+ORD0547,2025-12-05,CUST0095,Kabir Mehta,Pune,West,USB-C Hub,Electronics,1,32.0,0.15,Credit Card,27.2,19.0,8.2,December
+ORD0548,2025-04-26,CUST0048,Ishaan Rao,Mumbai,West,Notebook Set,Books & Stationery,4,12.0,0.0,Credit Card,48.0,20.0,28.0,April
+ORD0549,2025-05-20,CUST0130,Kiara Joshi,Delhi,North,Wireless Mouse,Electronics,2,18.0,0.1,Cash on Delivery,32.4,20.0,12.4,May
+ORD0550,2025-01-05,CUST0013,Dev Malhotra,Pune,West,Coffee Maker,Home & Kitchen,2,75.0,0.0,Debit Card,150.0,92.0,58.0,January
+ORD0551,2025-05-19,CUST0022,Vivaan Shah,Hyderabad,South,Desk Organizer,Books & Stationery,2,22.0,0.2,UPI,35.2,20.0,15.2,May
+ORD0552,2025-04-06,CUST0059,Tara Menon,Mumbai,West,Water Bottle,Home & Kitchen,2,16.0,0.15,Credit Card,27.2,12.0,15.2,April
+ORD0553,2025-06-21,CUST0029,Tara Menon,Ahmedabad,West,Bluetooth Headphones,Electronics,3,45.0,0.2,Credit Card,108.0,81.0,27.0,June
+ORD0554,2025-04-25,CUST0158,Sara Khan,Delhi,North,Coffee Maker,Home & Kitchen,4,75.0,0.2,UPI,240.0,184.0,56.0,April
+ORD0555,2025-11-24,CUST0021,Meera Iyer,Pune,West,Notebook Set,Books & Stationery,3,12.0,0.2,UPI,28.8,15.0,13.8,November
+ORD0556,2025-04-30,CUST0064,Ananya Nair,Kolkata,East,Backpack,Fashion,3,42.0,0.05,UPI,119.7,69.0,50.7,April
+ORD0557,2025-07-21,CUST0162,Aisha Reddy,Jaipur,North,Smart Watch,Electronics,2,95.0,0.15,UPI,161.5,124.0,37.5,July
+ORD0558,2025-08-04,CUST0007,Vivaan Shah,Mumbai,West,Desk Lamp,Home & Kitchen,1,28.0,0.05,Debit Card,26.6,15.0,11.6,August
+ORD0559,2025-06-12,CUST0017,Diya Patel,Ahmedabad,West,Desk Organizer,Books & Stationery,4,22.0,0.15,Cash on Delivery,74.8,40.0,34.8,June
+ORD0560,2025-06-28,CUST0025,Kiara Joshi,Jaipur,North,Cotton T-Shirt,Fashion,4,20.0,0.05,Credit Card,76.0,36.0,40.0,June
+ORD0561,2025-06-20,CUST0054,Arjun Das,Jaipur,North,Wireless Mouse,Electronics,2,18.0,0.05,UPI,34.2,20.0,14.2,June
+ORD0562,2025-08-31,CUST0070,Kiara Joshi,Mumbai,West,USB-C Hub,Electronics,3,32.0,0.0,Debit Card,96.0,57.0,39.0,August
+ORD0563,2025-05-01,CUST0070,Kiara Joshi,Delhi,North,Running Shoes,Fashion,3,68.0,0.1,Debit Card,183.6,117.0,66.6,May
+ORD0564,2025-01-07,CUST0069,Arjun Das,Delhi,North,Water Bottle,Home & Kitchen,2,16.0,0.2,Credit Card,25.6,12.0,13.6,January
+ORD0565,2025-02-14,CUST0164,Tara Menon,Kochi,South,Dumbbell Set,Sports,2,55.0,0.0,Credit Card,110.0,68.0,42.0,February
+ORD0566,2025-12-28,CUST0126,Meera Iyer,Pune,West,Desk Organizer,Books & Stationery,4,22.0,0.05,UPI,83.6,40.0,43.6,December
+ORD0567,2025-06-11,CUST0102,Aisha Reddy,Bengaluru,South,Bluetooth Headphones,Electronics,3,45.0,0.15,Credit Card,114.75,81.0,33.75,June
+ORD0568,2025-01-30,CUST0131,Rohan Gupta,Jaipur,North,Notebook Set,Books & Stationery,3,12.0,0.1,Debit Card,32.4,15.0,17.4,January
+ORD0569,2025-06-12,CUST0136,Aarav Sharma,Pune,West,Cricket Bat,Sports,3,48.0,0.2,UPI,115.2,87.0,28.2,June
+ORD0570,2025-02-06,CUST0101,Rohan Gupta,Ahmedabad,West,Smart Watch,Electronics,1,95.0,0.2,Debit Card,76.0,62.0,14.0,February
+ORD0571,2025-06-28,CUST0076,Aarav Sharma,Bengaluru,South,USB-C Hub,Electronics,4,32.0,0.05,Debit Card,121.6,76.0,45.6,June
+ORD0572,2025-04-23,CUST0037,Vivaan Shah,Kolkata,East,Bluetooth Headphones,Electronics,2,45.0,0.2,Debit Card,72.0,54.0,18.0,April
+ORD0573,2025-01-31,CUST0036,Meera Iyer,Delhi,North,Cotton T-Shirt,Fashion,1,20.0,0.2,Debit Card,16.0,9.0,7.0,January
+ORD0574,2025-08-03,CUST0110,Kabir Mehta,Delhi,North,Cotton T-Shirt,Fashion,3,20.0,0.0,UPI,60.0,27.0,33.0,August
+ORD0575,2025-01-27,CUST0132,Aisha Reddy,Kolkata,East,Wireless Mouse,Electronics,4,18.0,0.0,Debit Card,72.0,40.0,32.0,January
+ORD0576,2025-12-27,CUST0171,Meera Iyer,Hyderabad,South,Dumbbell Set,Sports,1,55.0,0.05,Credit Card,52.25,34.0,18.25,December
+ORD0577,2025-11-15,CUST0079,Ananya Nair,Bengaluru,South,Cotton T-Shirt,Fashion,4,20.0,0.1,Credit Card,72.0,36.0,36.0,November
+ORD0578,2025-04-17,CUST0108,Ishaan Rao,Kolkata,East,Notebook Set,Books & Stationery,3,12.0,0.2,UPI,28.8,15.0,13.8,April
+ORD0579,2025-05-24,CUST0070,Kiara Joshi,Bengaluru,South,USB-C Hub,Electronics,4,32.0,0.05,UPI,121.6,76.0,45.6,May
+ORD0580,2025-04-11,CUST0032,Diya Patel,Mumbai,West,Dumbbell Set,Sports,4,55.0,0.05,Cash on Delivery,209.0,136.0,73.0,April
+ORD0581,2025-11-04,CUST0006,Meera Iyer,Kochi,South,Bluetooth Headphones,Electronics,1,45.0,0.05,UPI,42.75,27.0,15.75,November
+ORD0582,2025-04-17,CUST0048,Ishaan Rao,Hyderabad,South,Desk Organizer,Books & Stationery,2,22.0,0.0,UPI,44.0,20.0,24.0,April
+ORD0583,2025-02-18,CUST0104,Tara Menon,Chennai,South,Coffee Maker,Home & Kitchen,4,75.0,0.1,Credit Card,270.0,184.0,86.0,February
+ORD0584,2025-04-25,CUST0149,Tara Menon,Hyderabad,South,USB-C Hub,Electronics,3,32.0,0.05,Debit Card,91.2,57.0,34.2,April
+ORD0585,2025-03-18,CUST0157,Vivaan Shah,Jaipur,North,Running Shoes,Fashion,3,68.0,0.1,UPI,183.6,117.0,66.6,March
+ORD0586,2025-04-29,CUST0031,Aarav Sharma,Kolkata,East,Bluetooth Headphones,Electronics,3,45.0,0.15,UPI,114.75,81.0,33.75,April
+ORD0587,2025-01-03,CUST0131,Rohan Gupta,Bengaluru,South,Wireless Mouse,Electronics,4,18.0,0.2,Cash on Delivery,57.6,40.0,17.6,January
+ORD0588,2025-01-28,CUST0017,Diya Patel,Hyderabad,South,Wireless Mouse,Electronics,4,18.0,0.0,Cash on Delivery,72.0,40.0,32.0,January
+ORD0589,2025-09-26,CUST0043,Dev Malhotra,Chennai,South,Water Bottle,Home & Kitchen,4,16.0,0.05,Cash on Delivery,60.8,24.0,36.8,September
+ORD0590,2025-11-20,CUST0089,Tara Menon,Bengaluru,South,Coffee Maker,Home & Kitchen,4,75.0,0.2,UPI,240.0,184.0,56.0,November
+ORD0591,2025-07-28,CUST0150,Neil Kapoor,Kochi,South,Wireless Mouse,Electronics,2,18.0,0.05,Cash on Delivery,34.2,20.0,14.2,July
+ORD0592,2025-02-10,CUST0120,Neil Kapoor,Kochi,South,Yoga Mat,Sports,4,25.0,0.0,Credit Card,100.0,48.0,52.0,February
+ORD0593,2025-01-23,CUST0066,Meera Iyer,Hyderabad,South,Coffee Maker,Home & Kitchen,2,75.0,0.05,UPI,142.5,92.0,50.5,January
+ORD0594,2025-09-12,CUST0055,Kiara Joshi,Ahmedabad,West,Smart Watch,Electronics,4,95.0,0.05,UPI,361.0,248.0,113.0,September
+ORD0595,2025-10-22,CUST0157,Vivaan Shah,Delhi,North,Desk Lamp,Home & Kitchen,3,28.0,0.0,Debit Card,84.0,45.0,39.0,October
+ORD0596,2025-12-20,CUST0153,Ishaan Rao,Bengaluru,South,Smart Watch,Electronics,2,95.0,0.0,UPI,190.0,124.0,66.0,December
+ORD0597,2025-02-11,CUST0009,Arjun Das,Delhi,North,Dumbbell Set,Sports,1,55.0,0.2,UPI,44.0,34.0,10.0,February
+ORD0598,2025-05-03,CUST0135,Neil Kapoor,Mumbai,West,Bluetooth Headphones,Electronics,4,45.0,0.1,Debit Card,162.0,108.0,54.0,May
+ORD0599,2025-11-05,CUST0065,Kabir Mehta,Pune,West,Wireless Mouse,Electronics,2,18.0,0.1,Net Banking,32.4,20.0,12.4,November
+ORD0600,2025-12-21,CUST0047,Diya Patel,Hyderabad,South,USB-C Hub,Electronics,3,32.0,0.0,Credit Card,96.0,57.0,39.0,December
