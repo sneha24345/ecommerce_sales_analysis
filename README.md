@@ -18,6 +18,9 @@ The project aims to identify sales trends, profitability, top-performing product
 •	Evaluate monthly sales and profit trends.
 •	Build an interactive Power BI dashboard.
 
+## dashboard
+<href="https://github.com/sneha24345/ecommerce_sales_analysis/blob/main/cleaned_ecommerce_sales.csv.csv">dataset
+
 # •	Clean and prepare raw e-commerce data using Python.
 •	Perform exploratory data analysis.
 •	Analyse revenue and profit.
@@ -61,6 +64,9 @@ Python is used for:
 •	Coffee is the highest-selling product among the visible top products, generating approximately 9K.
 •	August and December show strong monthly sales performance.
 •	UPI is the leading payment mode by revenue
+
+## dashboard
+https://github.com/sneha24345/ecommerce_sales_analysis/blob/main/cleaned_ecommerce_sales.csv.csv
 
 ## Conclusion
 The project demonstrates the use of Python and Power BI in the complete data analytics workflow. Python was used for data cleaning, preprocessing, and exploratory data analysis, while Power BI was used to develop an interactive dashboard for business performance monitoring.
